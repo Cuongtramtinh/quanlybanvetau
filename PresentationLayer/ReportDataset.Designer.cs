@@ -24,13 +24,13 @@ namespace PresentationLayer {
     [global::System.ComponentModel.Design.HelpKeywordAttribute("vs.data.DataSet")]
     public partial class ReportDataset : global::System.Data.DataSet {
         
-        private RptVeTauDataTable tableRptVeTau;
+        private rptVeTauDataTable tablerptVeTau;
         
-        private RptChuyenTauDataTable tableRptChuyenTau;
+        private rptChuyenTauDataTable tablerptChuyenTau;
         
-        private RptKhachHangDataTable tableRptKhachHang;
+        private rptKhachHangDataTable tablerptKhachHang;
         
-        private RptDoanhThuDataTable tableRptDoanhThu;
+        private rptDoanhThuDataTable tablerptDoanhThu;
         
         private global::System.Data.SchemaSerializationMode _schemaSerializationMode = global::System.Data.SchemaSerializationMode.IncludeSchema;
         
@@ -60,17 +60,17 @@ namespace PresentationLayer {
             if ((this.DetermineSchemaSerializationMode(info, context) == global::System.Data.SchemaSerializationMode.IncludeSchema)) {
                 global::System.Data.DataSet ds = new global::System.Data.DataSet();
                 ds.ReadXmlSchema(new global::System.Xml.XmlTextReader(new global::System.IO.StringReader(strSchema)));
-                if ((ds.Tables["RptVeTau"] != null)) {
-                    base.Tables.Add(new RptVeTauDataTable(ds.Tables["RptVeTau"]));
+                if ((ds.Tables["rptVeTau"] != null)) {
+                    base.Tables.Add(new rptVeTauDataTable(ds.Tables["rptVeTau"]));
                 }
-                if ((ds.Tables["RptChuyenTau"] != null)) {
-                    base.Tables.Add(new RptChuyenTauDataTable(ds.Tables["RptChuyenTau"]));
+                if ((ds.Tables["rptChuyenTau"] != null)) {
+                    base.Tables.Add(new rptChuyenTauDataTable(ds.Tables["rptChuyenTau"]));
                 }
-                if ((ds.Tables["RptKhachHang"] != null)) {
-                    base.Tables.Add(new RptKhachHangDataTable(ds.Tables["RptKhachHang"]));
+                if ((ds.Tables["rptKhachHang"] != null)) {
+                    base.Tables.Add(new rptKhachHangDataTable(ds.Tables["rptKhachHang"]));
                 }
-                if ((ds.Tables["RptDoanhThu"] != null)) {
-                    base.Tables.Add(new RptDoanhThuDataTable(ds.Tables["RptDoanhThu"]));
+                if ((ds.Tables["rptDoanhThu"] != null)) {
+                    base.Tables.Add(new rptDoanhThuDataTable(ds.Tables["rptDoanhThu"]));
                 }
                 this.DataSetName = ds.DataSetName;
                 this.Prefix = ds.Prefix;
@@ -94,9 +94,9 @@ namespace PresentationLayer {
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
         [global::System.ComponentModel.Browsable(false)]
         [global::System.ComponentModel.DesignerSerializationVisibility(global::System.ComponentModel.DesignerSerializationVisibility.Content)]
-        public RptVeTauDataTable RptVeTau {
+        public rptVeTauDataTable rptVeTau {
             get {
-                return this.tableRptVeTau;
+                return this.tablerptVeTau;
             }
         }
         
@@ -104,9 +104,9 @@ namespace PresentationLayer {
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
         [global::System.ComponentModel.Browsable(false)]
         [global::System.ComponentModel.DesignerSerializationVisibility(global::System.ComponentModel.DesignerSerializationVisibility.Content)]
-        public RptChuyenTauDataTable RptChuyenTau {
+        public rptChuyenTauDataTable rptChuyenTau {
             get {
-                return this.tableRptChuyenTau;
+                return this.tablerptChuyenTau;
             }
         }
         
@@ -114,9 +114,9 @@ namespace PresentationLayer {
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
         [global::System.ComponentModel.Browsable(false)]
         [global::System.ComponentModel.DesignerSerializationVisibility(global::System.ComponentModel.DesignerSerializationVisibility.Content)]
-        public RptKhachHangDataTable RptKhachHang {
+        public rptKhachHangDataTable rptKhachHang {
             get {
-                return this.tableRptKhachHang;
+                return this.tablerptKhachHang;
             }
         }
         
@@ -124,9 +124,9 @@ namespace PresentationLayer {
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
         [global::System.ComponentModel.Browsable(false)]
         [global::System.ComponentModel.DesignerSerializationVisibility(global::System.ComponentModel.DesignerSerializationVisibility.Content)]
-        public RptDoanhThuDataTable RptDoanhThu {
+        public rptDoanhThuDataTable rptDoanhThu {
             get {
-                return this.tableRptDoanhThu;
+                return this.tablerptDoanhThu;
             }
         }
         
@@ -197,17 +197,17 @@ namespace PresentationLayer {
                 this.Reset();
                 global::System.Data.DataSet ds = new global::System.Data.DataSet();
                 ds.ReadXml(reader);
-                if ((ds.Tables["RptVeTau"] != null)) {
-                    base.Tables.Add(new RptVeTauDataTable(ds.Tables["RptVeTau"]));
+                if ((ds.Tables["rptVeTau"] != null)) {
+                    base.Tables.Add(new rptVeTauDataTable(ds.Tables["rptVeTau"]));
                 }
-                if ((ds.Tables["RptChuyenTau"] != null)) {
-                    base.Tables.Add(new RptChuyenTauDataTable(ds.Tables["RptChuyenTau"]));
+                if ((ds.Tables["rptChuyenTau"] != null)) {
+                    base.Tables.Add(new rptChuyenTauDataTable(ds.Tables["rptChuyenTau"]));
                 }
-                if ((ds.Tables["RptKhachHang"] != null)) {
-                    base.Tables.Add(new RptKhachHangDataTable(ds.Tables["RptKhachHang"]));
+                if ((ds.Tables["rptKhachHang"] != null)) {
+                    base.Tables.Add(new rptKhachHangDataTable(ds.Tables["rptKhachHang"]));
                 }
-                if ((ds.Tables["RptDoanhThu"] != null)) {
-                    base.Tables.Add(new RptDoanhThuDataTable(ds.Tables["RptDoanhThu"]));
+                if ((ds.Tables["rptDoanhThu"] != null)) {
+                    base.Tables.Add(new rptDoanhThuDataTable(ds.Tables["rptDoanhThu"]));
                 }
                 this.DataSetName = ds.DataSetName;
                 this.Prefix = ds.Prefix;
@@ -242,28 +242,28 @@ namespace PresentationLayer {
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
         internal void InitVars(bool initTable) {
-            this.tableRptVeTau = ((RptVeTauDataTable)(base.Tables["RptVeTau"]));
+            this.tablerptVeTau = ((rptVeTauDataTable)(base.Tables["rptVeTau"]));
             if ((initTable == true)) {
-                if ((this.tableRptVeTau != null)) {
-                    this.tableRptVeTau.InitVars();
+                if ((this.tablerptVeTau != null)) {
+                    this.tablerptVeTau.InitVars();
                 }
             }
-            this.tableRptChuyenTau = ((RptChuyenTauDataTable)(base.Tables["RptChuyenTau"]));
+            this.tablerptChuyenTau = ((rptChuyenTauDataTable)(base.Tables["rptChuyenTau"]));
             if ((initTable == true)) {
-                if ((this.tableRptChuyenTau != null)) {
-                    this.tableRptChuyenTau.InitVars();
+                if ((this.tablerptChuyenTau != null)) {
+                    this.tablerptChuyenTau.InitVars();
                 }
             }
-            this.tableRptKhachHang = ((RptKhachHangDataTable)(base.Tables["RptKhachHang"]));
+            this.tablerptKhachHang = ((rptKhachHangDataTable)(base.Tables["rptKhachHang"]));
             if ((initTable == true)) {
-                if ((this.tableRptKhachHang != null)) {
-                    this.tableRptKhachHang.InitVars();
+                if ((this.tablerptKhachHang != null)) {
+                    this.tablerptKhachHang.InitVars();
                 }
             }
-            this.tableRptDoanhThu = ((RptDoanhThuDataTable)(base.Tables["RptDoanhThu"]));
+            this.tablerptDoanhThu = ((rptDoanhThuDataTable)(base.Tables["rptDoanhThu"]));
             if ((initTable == true)) {
-                if ((this.tableRptDoanhThu != null)) {
-                    this.tableRptDoanhThu.InitVars();
+                if ((this.tablerptDoanhThu != null)) {
+                    this.tablerptDoanhThu.InitVars();
                 }
             }
         }
@@ -276,37 +276,37 @@ namespace PresentationLayer {
             this.Namespace = "http://tempuri.org/ReportDataset.xsd";
             this.EnforceConstraints = true;
             this.SchemaSerializationMode = global::System.Data.SchemaSerializationMode.IncludeSchema;
-            this.tableRptVeTau = new RptVeTauDataTable();
-            base.Tables.Add(this.tableRptVeTau);
-            this.tableRptChuyenTau = new RptChuyenTauDataTable();
-            base.Tables.Add(this.tableRptChuyenTau);
-            this.tableRptKhachHang = new RptKhachHangDataTable();
-            base.Tables.Add(this.tableRptKhachHang);
-            this.tableRptDoanhThu = new RptDoanhThuDataTable();
-            base.Tables.Add(this.tableRptDoanhThu);
+            this.tablerptVeTau = new rptVeTauDataTable();
+            base.Tables.Add(this.tablerptVeTau);
+            this.tablerptChuyenTau = new rptChuyenTauDataTable();
+            base.Tables.Add(this.tablerptChuyenTau);
+            this.tablerptKhachHang = new rptKhachHangDataTable();
+            base.Tables.Add(this.tablerptKhachHang);
+            this.tablerptDoanhThu = new rptDoanhThuDataTable();
+            base.Tables.Add(this.tablerptDoanhThu);
         }
         
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-        private bool ShouldSerializeRptVeTau() {
+        private bool ShouldSerializerptVeTau() {
             return false;
         }
         
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-        private bool ShouldSerializeRptChuyenTau() {
+        private bool ShouldSerializerptChuyenTau() {
             return false;
         }
         
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-        private bool ShouldSerializeRptKhachHang() {
+        private bool ShouldSerializerptKhachHang() {
             return false;
         }
         
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-        private bool ShouldSerializeRptDoanhThu() {
+        private bool ShouldSerializerptDoanhThu() {
             return false;
         }
         
@@ -366,23 +366,23 @@ namespace PresentationLayer {
         }
         
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-        public delegate void RptVeTauRowChangeEventHandler(object sender, RptVeTauRowChangeEvent e);
+        public delegate void rptVeTauRowChangeEventHandler(object sender, rptVeTauRowChangeEvent e);
         
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-        public delegate void RptChuyenTauRowChangeEventHandler(object sender, RptChuyenTauRowChangeEvent e);
+        public delegate void rptChuyenTauRowChangeEventHandler(object sender, rptChuyenTauRowChangeEvent e);
         
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-        public delegate void RptKhachHangRowChangeEventHandler(object sender, RptKhachHangRowChangeEvent e);
+        public delegate void rptKhachHangRowChangeEventHandler(object sender, rptKhachHangRowChangeEvent e);
         
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-        public delegate void RptDoanhThuRowChangeEventHandler(object sender, RptDoanhThuRowChangeEvent e);
+        public delegate void rptDoanhThuRowChangeEventHandler(object sender, rptDoanhThuRowChangeEvent e);
         
         /// <summary>
         ///Represents the strongly named DataTable class.
         ///</summary>
         [global::System.Serializable()]
         [global::System.Xml.Serialization.XmlSchemaProviderAttribute("GetTypedTableSchema")]
-        public partial class RptVeTauDataTable : global::System.Data.TypedTableBase<RptVeTauRow> {
+        public partial class rptVeTauDataTable : global::System.Data.TypedTableBase<rptVeTauRow> {
             
             private global::System.Data.DataColumn columnMaVeTau;
             
@@ -412,8 +412,8 @@ namespace PresentationLayer {
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public RptVeTauDataTable() {
-                this.TableName = "RptVeTau";
+            public rptVeTauDataTable() {
+                this.TableName = "rptVeTau";
                 this.BeginInit();
                 this.InitClass();
                 this.EndInit();
@@ -421,7 +421,7 @@ namespace PresentationLayer {
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            internal RptVeTauDataTable(global::System.Data.DataTable table) {
+            internal rptVeTauDataTable(global::System.Data.DataTable table) {
                 this.TableName = table.TableName;
                 if ((table.CaseSensitive != table.DataSet.CaseSensitive)) {
                     this.CaseSensitive = table.CaseSensitive;
@@ -438,7 +438,7 @@ namespace PresentationLayer {
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            protected RptVeTauDataTable(global::System.Runtime.Serialization.SerializationInfo info, global::System.Runtime.Serialization.StreamingContext context) : 
+            protected rptVeTauDataTable(global::System.Runtime.Serialization.SerializationInfo info, global::System.Runtime.Serialization.StreamingContext context) : 
                     base(info, context) {
                 this.InitVars();
             }
@@ -558,34 +558,34 @@ namespace PresentationLayer {
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public RptVeTauRow this[int index] {
+            public rptVeTauRow this[int index] {
                 get {
-                    return ((RptVeTauRow)(this.Rows[index]));
+                    return ((rptVeTauRow)(this.Rows[index]));
                 }
             }
             
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public event RptVeTauRowChangeEventHandler RptVeTauRowChanging;
+            public event rptVeTauRowChangeEventHandler rptVeTauRowChanging;
             
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public event RptVeTauRowChangeEventHandler RptVeTauRowChanged;
+            public event rptVeTauRowChangeEventHandler rptVeTauRowChanged;
             
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public event RptVeTauRowChangeEventHandler RptVeTauRowDeleting;
+            public event rptVeTauRowChangeEventHandler rptVeTauRowDeleting;
             
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public event RptVeTauRowChangeEventHandler RptVeTauRowDeleted;
+            public event rptVeTauRowChangeEventHandler rptVeTauRowDeleted;
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public void AddRptVeTauRow(RptVeTauRow row) {
+            public void AddrptVeTauRow(rptVeTauRow row) {
                 this.Rows.Add(row);
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public RptVeTauRow AddRptVeTauRow(int MaVeTau, string HoVaTen, string SoDienThoai, string CanCuoc, string TenGaDi, string TenGaDen, System.DateTime ThoiGianKhoiHanh, string TenTau, string TenGhe, decimal GiaTien, System.DateTime NgayDatVe, string TrangThai, string PhuongThucThanhToan) {
-                RptVeTauRow rowRptVeTauRow = ((RptVeTauRow)(this.NewRow()));
+            public rptVeTauRow AddrptVeTauRow(int MaVeTau, string HoVaTen, string SoDienThoai, string CanCuoc, string TenGaDi, string TenGaDen, System.DateTime ThoiGianKhoiHanh, string TenTau, string TenGhe, decimal GiaTien, System.DateTime NgayDatVe, string TrangThai, string PhuongThucThanhToan) {
+                rptVeTauRow rowrptVeTauRow = ((rptVeTauRow)(this.NewRow()));
                 object[] columnValuesArray = new object[] {
                         MaVeTau,
                         HoVaTen,
@@ -600,15 +600,15 @@ namespace PresentationLayer {
                         NgayDatVe,
                         TrangThai,
                         PhuongThucThanhToan};
-                rowRptVeTauRow.ItemArray = columnValuesArray;
-                this.Rows.Add(rowRptVeTauRow);
-                return rowRptVeTauRow;
+                rowrptVeTauRow.ItemArray = columnValuesArray;
+                this.Rows.Add(rowrptVeTauRow);
+                return rowrptVeTauRow;
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public override global::System.Data.DataTable Clone() {
-                RptVeTauDataTable cln = ((RptVeTauDataTable)(base.Clone()));
+                rptVeTauDataTable cln = ((rptVeTauDataTable)(base.Clone()));
                 cln.InitVars();
                 return cln;
             }
@@ -616,7 +616,7 @@ namespace PresentationLayer {
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             protected override global::System.Data.DataTable CreateInstance() {
-                return new RptVeTauDataTable();
+                return new rptVeTauDataTable();
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
@@ -670,28 +670,28 @@ namespace PresentationLayer {
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public RptVeTauRow NewRptVeTauRow() {
-                return ((RptVeTauRow)(this.NewRow()));
+            public rptVeTauRow NewrptVeTauRow() {
+                return ((rptVeTauRow)(this.NewRow()));
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             protected override global::System.Data.DataRow NewRowFromBuilder(global::System.Data.DataRowBuilder builder) {
-                return new RptVeTauRow(builder);
+                return new rptVeTauRow(builder);
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             protected override global::System.Type GetRowType() {
-                return typeof(RptVeTauRow);
+                return typeof(rptVeTauRow);
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             protected override void OnRowChanged(global::System.Data.DataRowChangeEventArgs e) {
                 base.OnRowChanged(e);
-                if ((this.RptVeTauRowChanged != null)) {
-                    this.RptVeTauRowChanged(this, new RptVeTauRowChangeEvent(((RptVeTauRow)(e.Row)), e.Action));
+                if ((this.rptVeTauRowChanged != null)) {
+                    this.rptVeTauRowChanged(this, new rptVeTauRowChangeEvent(((rptVeTauRow)(e.Row)), e.Action));
                 }
             }
             
@@ -699,8 +699,8 @@ namespace PresentationLayer {
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             protected override void OnRowChanging(global::System.Data.DataRowChangeEventArgs e) {
                 base.OnRowChanging(e);
-                if ((this.RptVeTauRowChanging != null)) {
-                    this.RptVeTauRowChanging(this, new RptVeTauRowChangeEvent(((RptVeTauRow)(e.Row)), e.Action));
+                if ((this.rptVeTauRowChanging != null)) {
+                    this.rptVeTauRowChanging(this, new rptVeTauRowChangeEvent(((rptVeTauRow)(e.Row)), e.Action));
                 }
             }
             
@@ -708,8 +708,8 @@ namespace PresentationLayer {
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             protected override void OnRowDeleted(global::System.Data.DataRowChangeEventArgs e) {
                 base.OnRowDeleted(e);
-                if ((this.RptVeTauRowDeleted != null)) {
-                    this.RptVeTauRowDeleted(this, new RptVeTauRowChangeEvent(((RptVeTauRow)(e.Row)), e.Action));
+                if ((this.rptVeTauRowDeleted != null)) {
+                    this.rptVeTauRowDeleted(this, new rptVeTauRowChangeEvent(((rptVeTauRow)(e.Row)), e.Action));
                 }
             }
             
@@ -717,14 +717,14 @@ namespace PresentationLayer {
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             protected override void OnRowDeleting(global::System.Data.DataRowChangeEventArgs e) {
                 base.OnRowDeleting(e);
-                if ((this.RptVeTauRowDeleting != null)) {
-                    this.RptVeTauRowDeleting(this, new RptVeTauRowChangeEvent(((RptVeTauRow)(e.Row)), e.Action));
+                if ((this.rptVeTauRowDeleting != null)) {
+                    this.rptVeTauRowDeleting(this, new rptVeTauRowChangeEvent(((rptVeTauRow)(e.Row)), e.Action));
                 }
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public void RemoveRptVeTauRow(RptVeTauRow row) {
+            public void RemoverptVeTauRow(rptVeTauRow row) {
                 this.Rows.Remove(row);
             }
             
@@ -751,7 +751,7 @@ namespace PresentationLayer {
                 type.Attributes.Add(attribute1);
                 global::System.Xml.Schema.XmlSchemaAttribute attribute2 = new global::System.Xml.Schema.XmlSchemaAttribute();
                 attribute2.Name = "tableTypeName";
-                attribute2.FixedValue = "RptVeTauDataTable";
+                attribute2.FixedValue = "rptVeTauDataTable";
                 type.Attributes.Add(attribute2);
                 type.Particle = sequence;
                 global::System.Xml.Schema.XmlSchema dsSchema = ds.GetSchemaSerializable();
@@ -797,7 +797,7 @@ namespace PresentationLayer {
         ///</summary>
         [global::System.Serializable()]
         [global::System.Xml.Serialization.XmlSchemaProviderAttribute("GetTypedTableSchema")]
-        public partial class RptChuyenTauDataTable : global::System.Data.TypedTableBase<RptChuyenTauRow> {
+        public partial class rptChuyenTauDataTable : global::System.Data.TypedTableBase<rptChuyenTauRow> {
             
             private global::System.Data.DataColumn columnMaChuyenTau;
             
@@ -817,8 +817,8 @@ namespace PresentationLayer {
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public RptChuyenTauDataTable() {
-                this.TableName = "RptChuyenTau";
+            public rptChuyenTauDataTable() {
+                this.TableName = "rptChuyenTau";
                 this.BeginInit();
                 this.InitClass();
                 this.EndInit();
@@ -826,7 +826,7 @@ namespace PresentationLayer {
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            internal RptChuyenTauDataTable(global::System.Data.DataTable table) {
+            internal rptChuyenTauDataTable(global::System.Data.DataTable table) {
                 this.TableName = table.TableName;
                 if ((table.CaseSensitive != table.DataSet.CaseSensitive)) {
                     this.CaseSensitive = table.CaseSensitive;
@@ -843,7 +843,7 @@ namespace PresentationLayer {
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            protected RptChuyenTauDataTable(global::System.Runtime.Serialization.SerializationInfo info, global::System.Runtime.Serialization.StreamingContext context) : 
+            protected rptChuyenTauDataTable(global::System.Runtime.Serialization.SerializationInfo info, global::System.Runtime.Serialization.StreamingContext context) : 
                     base(info, context) {
                 this.InitVars();
             }
@@ -923,34 +923,34 @@ namespace PresentationLayer {
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public RptChuyenTauRow this[int index] {
+            public rptChuyenTauRow this[int index] {
                 get {
-                    return ((RptChuyenTauRow)(this.Rows[index]));
+                    return ((rptChuyenTauRow)(this.Rows[index]));
                 }
             }
             
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public event RptChuyenTauRowChangeEventHandler RptChuyenTauRowChanging;
+            public event rptChuyenTauRowChangeEventHandler rptChuyenTauRowChanging;
             
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public event RptChuyenTauRowChangeEventHandler RptChuyenTauRowChanged;
+            public event rptChuyenTauRowChangeEventHandler rptChuyenTauRowChanged;
             
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public event RptChuyenTauRowChangeEventHandler RptChuyenTauRowDeleting;
+            public event rptChuyenTauRowChangeEventHandler rptChuyenTauRowDeleting;
             
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public event RptChuyenTauRowChangeEventHandler RptChuyenTauRowDeleted;
+            public event rptChuyenTauRowChangeEventHandler rptChuyenTauRowDeleted;
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public void AddRptChuyenTauRow(RptChuyenTauRow row) {
+            public void AddrptChuyenTauRow(rptChuyenTauRow row) {
                 this.Rows.Add(row);
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public RptChuyenTauRow AddRptChuyenTauRow(int MaChuyenTau, string TenGaDi, string TenGaDen, System.DateTime ThoiGianKhoiHanh, System.DateTime ThoiGianDen, string TenTau, int SoGheTrong, int SoGheDaDat) {
-                RptChuyenTauRow rowRptChuyenTauRow = ((RptChuyenTauRow)(this.NewRow()));
+            public rptChuyenTauRow AddrptChuyenTauRow(int MaChuyenTau, string TenGaDi, string TenGaDen, System.DateTime ThoiGianKhoiHanh, System.DateTime ThoiGianDen, string TenTau, int SoGheTrong, int SoGheDaDat) {
+                rptChuyenTauRow rowrptChuyenTauRow = ((rptChuyenTauRow)(this.NewRow()));
                 object[] columnValuesArray = new object[] {
                         MaChuyenTau,
                         TenGaDi,
@@ -960,15 +960,15 @@ namespace PresentationLayer {
                         TenTau,
                         SoGheTrong,
                         SoGheDaDat};
-                rowRptChuyenTauRow.ItemArray = columnValuesArray;
-                this.Rows.Add(rowRptChuyenTauRow);
-                return rowRptChuyenTauRow;
+                rowrptChuyenTauRow.ItemArray = columnValuesArray;
+                this.Rows.Add(rowrptChuyenTauRow);
+                return rowrptChuyenTauRow;
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public override global::System.Data.DataTable Clone() {
-                RptChuyenTauDataTable cln = ((RptChuyenTauDataTable)(base.Clone()));
+                rptChuyenTauDataTable cln = ((rptChuyenTauDataTable)(base.Clone()));
                 cln.InitVars();
                 return cln;
             }
@@ -976,7 +976,7 @@ namespace PresentationLayer {
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             protected override global::System.Data.DataTable CreateInstance() {
-                return new RptChuyenTauDataTable();
+                return new rptChuyenTauDataTable();
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
@@ -1015,28 +1015,28 @@ namespace PresentationLayer {
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public RptChuyenTauRow NewRptChuyenTauRow() {
-                return ((RptChuyenTauRow)(this.NewRow()));
+            public rptChuyenTauRow NewrptChuyenTauRow() {
+                return ((rptChuyenTauRow)(this.NewRow()));
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             protected override global::System.Data.DataRow NewRowFromBuilder(global::System.Data.DataRowBuilder builder) {
-                return new RptChuyenTauRow(builder);
+                return new rptChuyenTauRow(builder);
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             protected override global::System.Type GetRowType() {
-                return typeof(RptChuyenTauRow);
+                return typeof(rptChuyenTauRow);
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             protected override void OnRowChanged(global::System.Data.DataRowChangeEventArgs e) {
                 base.OnRowChanged(e);
-                if ((this.RptChuyenTauRowChanged != null)) {
-                    this.RptChuyenTauRowChanged(this, new RptChuyenTauRowChangeEvent(((RptChuyenTauRow)(e.Row)), e.Action));
+                if ((this.rptChuyenTauRowChanged != null)) {
+                    this.rptChuyenTauRowChanged(this, new rptChuyenTauRowChangeEvent(((rptChuyenTauRow)(e.Row)), e.Action));
                 }
             }
             
@@ -1044,8 +1044,8 @@ namespace PresentationLayer {
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             protected override void OnRowChanging(global::System.Data.DataRowChangeEventArgs e) {
                 base.OnRowChanging(e);
-                if ((this.RptChuyenTauRowChanging != null)) {
-                    this.RptChuyenTauRowChanging(this, new RptChuyenTauRowChangeEvent(((RptChuyenTauRow)(e.Row)), e.Action));
+                if ((this.rptChuyenTauRowChanging != null)) {
+                    this.rptChuyenTauRowChanging(this, new rptChuyenTauRowChangeEvent(((rptChuyenTauRow)(e.Row)), e.Action));
                 }
             }
             
@@ -1053,8 +1053,8 @@ namespace PresentationLayer {
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             protected override void OnRowDeleted(global::System.Data.DataRowChangeEventArgs e) {
                 base.OnRowDeleted(e);
-                if ((this.RptChuyenTauRowDeleted != null)) {
-                    this.RptChuyenTauRowDeleted(this, new RptChuyenTauRowChangeEvent(((RptChuyenTauRow)(e.Row)), e.Action));
+                if ((this.rptChuyenTauRowDeleted != null)) {
+                    this.rptChuyenTauRowDeleted(this, new rptChuyenTauRowChangeEvent(((rptChuyenTauRow)(e.Row)), e.Action));
                 }
             }
             
@@ -1062,14 +1062,14 @@ namespace PresentationLayer {
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             protected override void OnRowDeleting(global::System.Data.DataRowChangeEventArgs e) {
                 base.OnRowDeleting(e);
-                if ((this.RptChuyenTauRowDeleting != null)) {
-                    this.RptChuyenTauRowDeleting(this, new RptChuyenTauRowChangeEvent(((RptChuyenTauRow)(e.Row)), e.Action));
+                if ((this.rptChuyenTauRowDeleting != null)) {
+                    this.rptChuyenTauRowDeleting(this, new rptChuyenTauRowChangeEvent(((rptChuyenTauRow)(e.Row)), e.Action));
                 }
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public void RemoveRptChuyenTauRow(RptChuyenTauRow row) {
+            public void RemoverptChuyenTauRow(rptChuyenTauRow row) {
                 this.Rows.Remove(row);
             }
             
@@ -1096,7 +1096,7 @@ namespace PresentationLayer {
                 type.Attributes.Add(attribute1);
                 global::System.Xml.Schema.XmlSchemaAttribute attribute2 = new global::System.Xml.Schema.XmlSchemaAttribute();
                 attribute2.Name = "tableTypeName";
-                attribute2.FixedValue = "RptChuyenTauDataTable";
+                attribute2.FixedValue = "rptChuyenTauDataTable";
                 type.Attributes.Add(attribute2);
                 type.Particle = sequence;
                 global::System.Xml.Schema.XmlSchema dsSchema = ds.GetSchemaSerializable();
@@ -1142,7 +1142,7 @@ namespace PresentationLayer {
         ///</summary>
         [global::System.Serializable()]
         [global::System.Xml.Serialization.XmlSchemaProviderAttribute("GetTypedTableSchema")]
-        public partial class RptKhachHangDataTable : global::System.Data.TypedTableBase<RptKhachHangRow> {
+        public partial class rptKhachHangDataTable : global::System.Data.TypedTableBase<rptKhachHangRow> {
             
             private global::System.Data.DataColumn columnMaKH;
             
@@ -1160,8 +1160,8 @@ namespace PresentationLayer {
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public RptKhachHangDataTable() {
-                this.TableName = "RptKhachHang";
+            public rptKhachHangDataTable() {
+                this.TableName = "rptKhachHang";
                 this.BeginInit();
                 this.InitClass();
                 this.EndInit();
@@ -1169,7 +1169,7 @@ namespace PresentationLayer {
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            internal RptKhachHangDataTable(global::System.Data.DataTable table) {
+            internal rptKhachHangDataTable(global::System.Data.DataTable table) {
                 this.TableName = table.TableName;
                 if ((table.CaseSensitive != table.DataSet.CaseSensitive)) {
                     this.CaseSensitive = table.CaseSensitive;
@@ -1186,7 +1186,7 @@ namespace PresentationLayer {
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            protected RptKhachHangDataTable(global::System.Runtime.Serialization.SerializationInfo info, global::System.Runtime.Serialization.StreamingContext context) : 
+            protected rptKhachHangDataTable(global::System.Runtime.Serialization.SerializationInfo info, global::System.Runtime.Serialization.StreamingContext context) : 
                     base(info, context) {
                 this.InitVars();
             }
@@ -1258,34 +1258,34 @@ namespace PresentationLayer {
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public RptKhachHangRow this[int index] {
+            public rptKhachHangRow this[int index] {
                 get {
-                    return ((RptKhachHangRow)(this.Rows[index]));
+                    return ((rptKhachHangRow)(this.Rows[index]));
                 }
             }
             
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public event RptKhachHangRowChangeEventHandler RptKhachHangRowChanging;
+            public event rptKhachHangRowChangeEventHandler rptKhachHangRowChanging;
             
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public event RptKhachHangRowChangeEventHandler RptKhachHangRowChanged;
+            public event rptKhachHangRowChangeEventHandler rptKhachHangRowChanged;
             
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public event RptKhachHangRowChangeEventHandler RptKhachHangRowDeleting;
+            public event rptKhachHangRowChangeEventHandler rptKhachHangRowDeleting;
             
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public event RptKhachHangRowChangeEventHandler RptKhachHangRowDeleted;
+            public event rptKhachHangRowChangeEventHandler rptKhachHangRowDeleted;
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public void AddRptKhachHangRow(RptKhachHangRow row) {
+            public void AddrptKhachHangRow(rptKhachHangRow row) {
                 this.Rows.Add(row);
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public RptKhachHangRow AddRptKhachHangRow(int MaKH, string HoVaTen, string Email, string SoDienThoai, string DiaChi, int SoLuongVeDaMua, decimal TongTienDaThanhToan) {
-                RptKhachHangRow rowRptKhachHangRow = ((RptKhachHangRow)(this.NewRow()));
+            public rptKhachHangRow AddrptKhachHangRow(int MaKH, string HoVaTen, string Email, string SoDienThoai, string DiaChi, int SoLuongVeDaMua, decimal TongTienDaThanhToan) {
+                rptKhachHangRow rowrptKhachHangRow = ((rptKhachHangRow)(this.NewRow()));
                 object[] columnValuesArray = new object[] {
                         MaKH,
                         HoVaTen,
@@ -1294,15 +1294,15 @@ namespace PresentationLayer {
                         DiaChi,
                         SoLuongVeDaMua,
                         TongTienDaThanhToan};
-                rowRptKhachHangRow.ItemArray = columnValuesArray;
-                this.Rows.Add(rowRptKhachHangRow);
-                return rowRptKhachHangRow;
+                rowrptKhachHangRow.ItemArray = columnValuesArray;
+                this.Rows.Add(rowrptKhachHangRow);
+                return rowrptKhachHangRow;
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public override global::System.Data.DataTable Clone() {
-                RptKhachHangDataTable cln = ((RptKhachHangDataTable)(base.Clone()));
+                rptKhachHangDataTable cln = ((rptKhachHangDataTable)(base.Clone()));
                 cln.InitVars();
                 return cln;
             }
@@ -1310,7 +1310,7 @@ namespace PresentationLayer {
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             protected override global::System.Data.DataTable CreateInstance() {
-                return new RptKhachHangDataTable();
+                return new rptKhachHangDataTable();
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
@@ -1346,28 +1346,28 @@ namespace PresentationLayer {
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public RptKhachHangRow NewRptKhachHangRow() {
-                return ((RptKhachHangRow)(this.NewRow()));
+            public rptKhachHangRow NewrptKhachHangRow() {
+                return ((rptKhachHangRow)(this.NewRow()));
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             protected override global::System.Data.DataRow NewRowFromBuilder(global::System.Data.DataRowBuilder builder) {
-                return new RptKhachHangRow(builder);
+                return new rptKhachHangRow(builder);
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             protected override global::System.Type GetRowType() {
-                return typeof(RptKhachHangRow);
+                return typeof(rptKhachHangRow);
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             protected override void OnRowChanged(global::System.Data.DataRowChangeEventArgs e) {
                 base.OnRowChanged(e);
-                if ((this.RptKhachHangRowChanged != null)) {
-                    this.RptKhachHangRowChanged(this, new RptKhachHangRowChangeEvent(((RptKhachHangRow)(e.Row)), e.Action));
+                if ((this.rptKhachHangRowChanged != null)) {
+                    this.rptKhachHangRowChanged(this, new rptKhachHangRowChangeEvent(((rptKhachHangRow)(e.Row)), e.Action));
                 }
             }
             
@@ -1375,8 +1375,8 @@ namespace PresentationLayer {
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             protected override void OnRowChanging(global::System.Data.DataRowChangeEventArgs e) {
                 base.OnRowChanging(e);
-                if ((this.RptKhachHangRowChanging != null)) {
-                    this.RptKhachHangRowChanging(this, new RptKhachHangRowChangeEvent(((RptKhachHangRow)(e.Row)), e.Action));
+                if ((this.rptKhachHangRowChanging != null)) {
+                    this.rptKhachHangRowChanging(this, new rptKhachHangRowChangeEvent(((rptKhachHangRow)(e.Row)), e.Action));
                 }
             }
             
@@ -1384,8 +1384,8 @@ namespace PresentationLayer {
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             protected override void OnRowDeleted(global::System.Data.DataRowChangeEventArgs e) {
                 base.OnRowDeleted(e);
-                if ((this.RptKhachHangRowDeleted != null)) {
-                    this.RptKhachHangRowDeleted(this, new RptKhachHangRowChangeEvent(((RptKhachHangRow)(e.Row)), e.Action));
+                if ((this.rptKhachHangRowDeleted != null)) {
+                    this.rptKhachHangRowDeleted(this, new rptKhachHangRowChangeEvent(((rptKhachHangRow)(e.Row)), e.Action));
                 }
             }
             
@@ -1393,14 +1393,14 @@ namespace PresentationLayer {
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             protected override void OnRowDeleting(global::System.Data.DataRowChangeEventArgs e) {
                 base.OnRowDeleting(e);
-                if ((this.RptKhachHangRowDeleting != null)) {
-                    this.RptKhachHangRowDeleting(this, new RptKhachHangRowChangeEvent(((RptKhachHangRow)(e.Row)), e.Action));
+                if ((this.rptKhachHangRowDeleting != null)) {
+                    this.rptKhachHangRowDeleting(this, new rptKhachHangRowChangeEvent(((rptKhachHangRow)(e.Row)), e.Action));
                 }
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public void RemoveRptKhachHangRow(RptKhachHangRow row) {
+            public void RemoverptKhachHangRow(rptKhachHangRow row) {
                 this.Rows.Remove(row);
             }
             
@@ -1427,7 +1427,7 @@ namespace PresentationLayer {
                 type.Attributes.Add(attribute1);
                 global::System.Xml.Schema.XmlSchemaAttribute attribute2 = new global::System.Xml.Schema.XmlSchemaAttribute();
                 attribute2.Name = "tableTypeName";
-                attribute2.FixedValue = "RptKhachHangDataTable";
+                attribute2.FixedValue = "rptKhachHangDataTable";
                 type.Attributes.Add(attribute2);
                 type.Particle = sequence;
                 global::System.Xml.Schema.XmlSchema dsSchema = ds.GetSchemaSerializable();
@@ -1473,7 +1473,7 @@ namespace PresentationLayer {
         ///</summary>
         [global::System.Serializable()]
         [global::System.Xml.Serialization.XmlSchemaProviderAttribute("GetTypedTableSchema")]
-        public partial class RptDoanhThuDataTable : global::System.Data.TypedTableBase<RptDoanhThuRow> {
+        public partial class rptDoanhThuDataTable : global::System.Data.TypedTableBase<rptDoanhThuRow> {
             
             private global::System.Data.DataColumn columnThang;
             
@@ -1487,8 +1487,8 @@ namespace PresentationLayer {
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public RptDoanhThuDataTable() {
-                this.TableName = "RptDoanhThu";
+            public rptDoanhThuDataTable() {
+                this.TableName = "rptDoanhThu";
                 this.BeginInit();
                 this.InitClass();
                 this.EndInit();
@@ -1496,7 +1496,7 @@ namespace PresentationLayer {
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            internal RptDoanhThuDataTable(global::System.Data.DataTable table) {
+            internal rptDoanhThuDataTable(global::System.Data.DataTable table) {
                 this.TableName = table.TableName;
                 if ((table.CaseSensitive != table.DataSet.CaseSensitive)) {
                     this.CaseSensitive = table.CaseSensitive;
@@ -1513,7 +1513,7 @@ namespace PresentationLayer {
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            protected RptDoanhThuDataTable(global::System.Runtime.Serialization.SerializationInfo info, global::System.Runtime.Serialization.StreamingContext context) : 
+            protected rptDoanhThuDataTable(global::System.Runtime.Serialization.SerializationInfo info, global::System.Runtime.Serialization.StreamingContext context) : 
                     base(info, context) {
                 this.InitVars();
             }
@@ -1569,49 +1569,49 @@ namespace PresentationLayer {
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public RptDoanhThuRow this[int index] {
+            public rptDoanhThuRow this[int index] {
                 get {
-                    return ((RptDoanhThuRow)(this.Rows[index]));
+                    return ((rptDoanhThuRow)(this.Rows[index]));
                 }
             }
             
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public event RptDoanhThuRowChangeEventHandler RptDoanhThuRowChanging;
+            public event rptDoanhThuRowChangeEventHandler rptDoanhThuRowChanging;
             
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public event RptDoanhThuRowChangeEventHandler RptDoanhThuRowChanged;
+            public event rptDoanhThuRowChangeEventHandler rptDoanhThuRowChanged;
             
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public event RptDoanhThuRowChangeEventHandler RptDoanhThuRowDeleting;
+            public event rptDoanhThuRowChangeEventHandler rptDoanhThuRowDeleting;
             
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public event RptDoanhThuRowChangeEventHandler RptDoanhThuRowDeleted;
+            public event rptDoanhThuRowChangeEventHandler rptDoanhThuRowDeleted;
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public void AddRptDoanhThuRow(RptDoanhThuRow row) {
+            public void AddrptDoanhThuRow(rptDoanhThuRow row) {
                 this.Rows.Add(row);
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public RptDoanhThuRow AddRptDoanhThuRow(int Thang, int Nam, int SoLuongVe, decimal DoanhThu, decimal TiLe) {
-                RptDoanhThuRow rowRptDoanhThuRow = ((RptDoanhThuRow)(this.NewRow()));
+            public rptDoanhThuRow AddrptDoanhThuRow(int Thang, int Nam, int SoLuongVe, decimal DoanhThu, decimal TiLe) {
+                rptDoanhThuRow rowrptDoanhThuRow = ((rptDoanhThuRow)(this.NewRow()));
                 object[] columnValuesArray = new object[] {
                         Thang,
                         Nam,
                         SoLuongVe,
                         DoanhThu,
                         TiLe};
-                rowRptDoanhThuRow.ItemArray = columnValuesArray;
-                this.Rows.Add(rowRptDoanhThuRow);
-                return rowRptDoanhThuRow;
+                rowrptDoanhThuRow.ItemArray = columnValuesArray;
+                this.Rows.Add(rowrptDoanhThuRow);
+                return rowrptDoanhThuRow;
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public override global::System.Data.DataTable Clone() {
-                RptDoanhThuDataTable cln = ((RptDoanhThuDataTable)(base.Clone()));
+                rptDoanhThuDataTable cln = ((rptDoanhThuDataTable)(base.Clone()));
                 cln.InitVars();
                 return cln;
             }
@@ -1619,7 +1619,7 @@ namespace PresentationLayer {
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             protected override global::System.Data.DataTable CreateInstance() {
-                return new RptDoanhThuDataTable();
+                return new rptDoanhThuDataTable();
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
@@ -1649,28 +1649,28 @@ namespace PresentationLayer {
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public RptDoanhThuRow NewRptDoanhThuRow() {
-                return ((RptDoanhThuRow)(this.NewRow()));
+            public rptDoanhThuRow NewrptDoanhThuRow() {
+                return ((rptDoanhThuRow)(this.NewRow()));
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             protected override global::System.Data.DataRow NewRowFromBuilder(global::System.Data.DataRowBuilder builder) {
-                return new RptDoanhThuRow(builder);
+                return new rptDoanhThuRow(builder);
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             protected override global::System.Type GetRowType() {
-                return typeof(RptDoanhThuRow);
+                return typeof(rptDoanhThuRow);
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             protected override void OnRowChanged(global::System.Data.DataRowChangeEventArgs e) {
                 base.OnRowChanged(e);
-                if ((this.RptDoanhThuRowChanged != null)) {
-                    this.RptDoanhThuRowChanged(this, new RptDoanhThuRowChangeEvent(((RptDoanhThuRow)(e.Row)), e.Action));
+                if ((this.rptDoanhThuRowChanged != null)) {
+                    this.rptDoanhThuRowChanged(this, new rptDoanhThuRowChangeEvent(((rptDoanhThuRow)(e.Row)), e.Action));
                 }
             }
             
@@ -1678,8 +1678,8 @@ namespace PresentationLayer {
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             protected override void OnRowChanging(global::System.Data.DataRowChangeEventArgs e) {
                 base.OnRowChanging(e);
-                if ((this.RptDoanhThuRowChanging != null)) {
-                    this.RptDoanhThuRowChanging(this, new RptDoanhThuRowChangeEvent(((RptDoanhThuRow)(e.Row)), e.Action));
+                if ((this.rptDoanhThuRowChanging != null)) {
+                    this.rptDoanhThuRowChanging(this, new rptDoanhThuRowChangeEvent(((rptDoanhThuRow)(e.Row)), e.Action));
                 }
             }
             
@@ -1687,8 +1687,8 @@ namespace PresentationLayer {
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             protected override void OnRowDeleted(global::System.Data.DataRowChangeEventArgs e) {
                 base.OnRowDeleted(e);
-                if ((this.RptDoanhThuRowDeleted != null)) {
-                    this.RptDoanhThuRowDeleted(this, new RptDoanhThuRowChangeEvent(((RptDoanhThuRow)(e.Row)), e.Action));
+                if ((this.rptDoanhThuRowDeleted != null)) {
+                    this.rptDoanhThuRowDeleted(this, new rptDoanhThuRowChangeEvent(((rptDoanhThuRow)(e.Row)), e.Action));
                 }
             }
             
@@ -1696,14 +1696,14 @@ namespace PresentationLayer {
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             protected override void OnRowDeleting(global::System.Data.DataRowChangeEventArgs e) {
                 base.OnRowDeleting(e);
-                if ((this.RptDoanhThuRowDeleting != null)) {
-                    this.RptDoanhThuRowDeleting(this, new RptDoanhThuRowChangeEvent(((RptDoanhThuRow)(e.Row)), e.Action));
+                if ((this.rptDoanhThuRowDeleting != null)) {
+                    this.rptDoanhThuRowDeleting(this, new rptDoanhThuRowChangeEvent(((rptDoanhThuRow)(e.Row)), e.Action));
                 }
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public void RemoveRptDoanhThuRow(RptDoanhThuRow row) {
+            public void RemoverptDoanhThuRow(rptDoanhThuRow row) {
                 this.Rows.Remove(row);
             }
             
@@ -1730,7 +1730,7 @@ namespace PresentationLayer {
                 type.Attributes.Add(attribute1);
                 global::System.Xml.Schema.XmlSchemaAttribute attribute2 = new global::System.Xml.Schema.XmlSchemaAttribute();
                 attribute2.Name = "tableTypeName";
-                attribute2.FixedValue = "RptDoanhThuDataTable";
+                attribute2.FixedValue = "rptDoanhThuDataTable";
                 type.Attributes.Add(attribute2);
                 type.Particle = sequence;
                 global::System.Xml.Schema.XmlSchema dsSchema = ds.GetSchemaSerializable();
@@ -1774,15 +1774,15 @@ namespace PresentationLayer {
         /// <summary>
         ///Represents strongly named DataRow class.
         ///</summary>
-        public partial class RptVeTauRow : global::System.Data.DataRow {
+        public partial class rptVeTauRow : global::System.Data.DataRow {
             
-            private RptVeTauDataTable tableRptVeTau;
+            private rptVeTauDataTable tablerptVeTau;
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            internal RptVeTauRow(global::System.Data.DataRowBuilder rb) : 
+            internal rptVeTauRow(global::System.Data.DataRowBuilder rb) : 
                     base(rb) {
-                this.tableRptVeTau = ((RptVeTauDataTable)(this.Table));
+                this.tablerptVeTau = ((rptVeTauDataTable)(this.Table));
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
@@ -1790,14 +1790,14 @@ namespace PresentationLayer {
             public int MaVeTau {
                 get {
                     try {
-                        return ((int)(this[this.tableRptVeTau.MaVeTauColumn]));
+                        return ((int)(this[this.tablerptVeTau.MaVeTauColumn]));
                     }
                     catch (global::System.InvalidCastException e) {
-                        throw new global::System.Data.StrongTypingException("The value for column \'MaVeTau\' in table \'RptVeTau\' is DBNull.", e);
+                        throw new global::System.Data.StrongTypingException("The value for column \'MaVeTau\' in table \'rptVeTau\' is DBNull.", e);
                     }
                 }
                 set {
-                    this[this.tableRptVeTau.MaVeTauColumn] = value;
+                    this[this.tablerptVeTau.MaVeTauColumn] = value;
                 }
             }
             
@@ -1806,14 +1806,14 @@ namespace PresentationLayer {
             public string HoVaTen {
                 get {
                     try {
-                        return ((string)(this[this.tableRptVeTau.HoVaTenColumn]));
+                        return ((string)(this[this.tablerptVeTau.HoVaTenColumn]));
                     }
                     catch (global::System.InvalidCastException e) {
-                        throw new global::System.Data.StrongTypingException("The value for column \'HoVaTen\' in table \'RptVeTau\' is DBNull.", e);
+                        throw new global::System.Data.StrongTypingException("The value for column \'HoVaTen\' in table \'rptVeTau\' is DBNull.", e);
                     }
                 }
                 set {
-                    this[this.tableRptVeTau.HoVaTenColumn] = value;
+                    this[this.tablerptVeTau.HoVaTenColumn] = value;
                 }
             }
             
@@ -1822,14 +1822,14 @@ namespace PresentationLayer {
             public string SoDienThoai {
                 get {
                     try {
-                        return ((string)(this[this.tableRptVeTau.SoDienThoaiColumn]));
+                        return ((string)(this[this.tablerptVeTau.SoDienThoaiColumn]));
                     }
                     catch (global::System.InvalidCastException e) {
-                        throw new global::System.Data.StrongTypingException("The value for column \'SoDienThoai\' in table \'RptVeTau\' is DBNull.", e);
+                        throw new global::System.Data.StrongTypingException("The value for column \'SoDienThoai\' in table \'rptVeTau\' is DBNull.", e);
                     }
                 }
                 set {
-                    this[this.tableRptVeTau.SoDienThoaiColumn] = value;
+                    this[this.tablerptVeTau.SoDienThoaiColumn] = value;
                 }
             }
             
@@ -1838,14 +1838,14 @@ namespace PresentationLayer {
             public string CanCuoc {
                 get {
                     try {
-                        return ((string)(this[this.tableRptVeTau.CanCuocColumn]));
+                        return ((string)(this[this.tablerptVeTau.CanCuocColumn]));
                     }
                     catch (global::System.InvalidCastException e) {
-                        throw new global::System.Data.StrongTypingException("The value for column \'CanCuoc\' in table \'RptVeTau\' is DBNull.", e);
+                        throw new global::System.Data.StrongTypingException("The value for column \'CanCuoc\' in table \'rptVeTau\' is DBNull.", e);
                     }
                 }
                 set {
-                    this[this.tableRptVeTau.CanCuocColumn] = value;
+                    this[this.tablerptVeTau.CanCuocColumn] = value;
                 }
             }
             
@@ -1854,14 +1854,14 @@ namespace PresentationLayer {
             public string TenGaDi {
                 get {
                     try {
-                        return ((string)(this[this.tableRptVeTau.TenGaDiColumn]));
+                        return ((string)(this[this.tablerptVeTau.TenGaDiColumn]));
                     }
                     catch (global::System.InvalidCastException e) {
-                        throw new global::System.Data.StrongTypingException("The value for column \'TenGaDi\' in table \'RptVeTau\' is DBNull.", e);
+                        throw new global::System.Data.StrongTypingException("The value for column \'TenGaDi\' in table \'rptVeTau\' is DBNull.", e);
                     }
                 }
                 set {
-                    this[this.tableRptVeTau.TenGaDiColumn] = value;
+                    this[this.tablerptVeTau.TenGaDiColumn] = value;
                 }
             }
             
@@ -1870,14 +1870,14 @@ namespace PresentationLayer {
             public string TenGaDen {
                 get {
                     try {
-                        return ((string)(this[this.tableRptVeTau.TenGaDenColumn]));
+                        return ((string)(this[this.tablerptVeTau.TenGaDenColumn]));
                     }
                     catch (global::System.InvalidCastException e) {
-                        throw new global::System.Data.StrongTypingException("The value for column \'TenGaDen\' in table \'RptVeTau\' is DBNull.", e);
+                        throw new global::System.Data.StrongTypingException("The value for column \'TenGaDen\' in table \'rptVeTau\' is DBNull.", e);
                     }
                 }
                 set {
-                    this[this.tableRptVeTau.TenGaDenColumn] = value;
+                    this[this.tablerptVeTau.TenGaDenColumn] = value;
                 }
             }
             
@@ -1886,14 +1886,14 @@ namespace PresentationLayer {
             public System.DateTime ThoiGianKhoiHanh {
                 get {
                     try {
-                        return ((global::System.DateTime)(this[this.tableRptVeTau.ThoiGianKhoiHanhColumn]));
+                        return ((global::System.DateTime)(this[this.tablerptVeTau.ThoiGianKhoiHanhColumn]));
                     }
                     catch (global::System.InvalidCastException e) {
-                        throw new global::System.Data.StrongTypingException("The value for column \'ThoiGianKhoiHanh\' in table \'RptVeTau\' is DBNull.", e);
+                        throw new global::System.Data.StrongTypingException("The value for column \'ThoiGianKhoiHanh\' in table \'rptVeTau\' is DBNull.", e);
                     }
                 }
                 set {
-                    this[this.tableRptVeTau.ThoiGianKhoiHanhColumn] = value;
+                    this[this.tablerptVeTau.ThoiGianKhoiHanhColumn] = value;
                 }
             }
             
@@ -1902,14 +1902,14 @@ namespace PresentationLayer {
             public string TenTau {
                 get {
                     try {
-                        return ((string)(this[this.tableRptVeTau.TenTauColumn]));
+                        return ((string)(this[this.tablerptVeTau.TenTauColumn]));
                     }
                     catch (global::System.InvalidCastException e) {
-                        throw new global::System.Data.StrongTypingException("The value for column \'TenTau\' in table \'RptVeTau\' is DBNull.", e);
+                        throw new global::System.Data.StrongTypingException("The value for column \'TenTau\' in table \'rptVeTau\' is DBNull.", e);
                     }
                 }
                 set {
-                    this[this.tableRptVeTau.TenTauColumn] = value;
+                    this[this.tablerptVeTau.TenTauColumn] = value;
                 }
             }
             
@@ -1918,14 +1918,14 @@ namespace PresentationLayer {
             public string TenGhe {
                 get {
                     try {
-                        return ((string)(this[this.tableRptVeTau.TenGheColumn]));
+                        return ((string)(this[this.tablerptVeTau.TenGheColumn]));
                     }
                     catch (global::System.InvalidCastException e) {
-                        throw new global::System.Data.StrongTypingException("The value for column \'TenGhe\' in table \'RptVeTau\' is DBNull.", e);
+                        throw new global::System.Data.StrongTypingException("The value for column \'TenGhe\' in table \'rptVeTau\' is DBNull.", e);
                     }
                 }
                 set {
-                    this[this.tableRptVeTau.TenGheColumn] = value;
+                    this[this.tablerptVeTau.TenGheColumn] = value;
                 }
             }
             
@@ -1934,14 +1934,14 @@ namespace PresentationLayer {
             public decimal GiaTien {
                 get {
                     try {
-                        return ((decimal)(this[this.tableRptVeTau.GiaTienColumn]));
+                        return ((decimal)(this[this.tablerptVeTau.GiaTienColumn]));
                     }
                     catch (global::System.InvalidCastException e) {
-                        throw new global::System.Data.StrongTypingException("The value for column \'GiaTien\' in table \'RptVeTau\' is DBNull.", e);
+                        throw new global::System.Data.StrongTypingException("The value for column \'GiaTien\' in table \'rptVeTau\' is DBNull.", e);
                     }
                 }
                 set {
-                    this[this.tableRptVeTau.GiaTienColumn] = value;
+                    this[this.tablerptVeTau.GiaTienColumn] = value;
                 }
             }
             
@@ -1950,14 +1950,14 @@ namespace PresentationLayer {
             public System.DateTime NgayDatVe {
                 get {
                     try {
-                        return ((global::System.DateTime)(this[this.tableRptVeTau.NgayDatVeColumn]));
+                        return ((global::System.DateTime)(this[this.tablerptVeTau.NgayDatVeColumn]));
                     }
                     catch (global::System.InvalidCastException e) {
-                        throw new global::System.Data.StrongTypingException("The value for column \'NgayDatVe\' in table \'RptVeTau\' is DBNull.", e);
+                        throw new global::System.Data.StrongTypingException("The value for column \'NgayDatVe\' in table \'rptVeTau\' is DBNull.", e);
                     }
                 }
                 set {
-                    this[this.tableRptVeTau.NgayDatVeColumn] = value;
+                    this[this.tablerptVeTau.NgayDatVeColumn] = value;
                 }
             }
             
@@ -1966,14 +1966,14 @@ namespace PresentationLayer {
             public string TrangThai {
                 get {
                     try {
-                        return ((string)(this[this.tableRptVeTau.TrangThaiColumn]));
+                        return ((string)(this[this.tablerptVeTau.TrangThaiColumn]));
                     }
                     catch (global::System.InvalidCastException e) {
-                        throw new global::System.Data.StrongTypingException("The value for column \'TrangThai\' in table \'RptVeTau\' is DBNull.", e);
+                        throw new global::System.Data.StrongTypingException("The value for column \'TrangThai\' in table \'rptVeTau\' is DBNull.", e);
                     }
                 }
                 set {
-                    this[this.tableRptVeTau.TrangThaiColumn] = value;
+                    this[this.tablerptVeTau.TrangThaiColumn] = value;
                 }
             }
             
@@ -1982,186 +1982,186 @@ namespace PresentationLayer {
             public string PhuongThucThanhToan {
                 get {
                     try {
-                        return ((string)(this[this.tableRptVeTau.PhuongThucThanhToanColumn]));
+                        return ((string)(this[this.tablerptVeTau.PhuongThucThanhToanColumn]));
                     }
                     catch (global::System.InvalidCastException e) {
-                        throw new global::System.Data.StrongTypingException("The value for column \'PhuongThucThanhToan\' in table \'RptVeTau\' is DBNull.", e);
+                        throw new global::System.Data.StrongTypingException("The value for column \'PhuongThucThanhToan\' in table \'rptVeTau\' is DBNull.", e);
                     }
                 }
                 set {
-                    this[this.tableRptVeTau.PhuongThucThanhToanColumn] = value;
+                    this[this.tablerptVeTau.PhuongThucThanhToanColumn] = value;
                 }
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public bool IsMaVeTauNull() {
-                return this.IsNull(this.tableRptVeTau.MaVeTauColumn);
+                return this.IsNull(this.tablerptVeTau.MaVeTauColumn);
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public void SetMaVeTauNull() {
-                this[this.tableRptVeTau.MaVeTauColumn] = global::System.Convert.DBNull;
+                this[this.tablerptVeTau.MaVeTauColumn] = global::System.Convert.DBNull;
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public bool IsHoVaTenNull() {
-                return this.IsNull(this.tableRptVeTau.HoVaTenColumn);
+                return this.IsNull(this.tablerptVeTau.HoVaTenColumn);
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public void SetHoVaTenNull() {
-                this[this.tableRptVeTau.HoVaTenColumn] = global::System.Convert.DBNull;
+                this[this.tablerptVeTau.HoVaTenColumn] = global::System.Convert.DBNull;
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public bool IsSoDienThoaiNull() {
-                return this.IsNull(this.tableRptVeTau.SoDienThoaiColumn);
+                return this.IsNull(this.tablerptVeTau.SoDienThoaiColumn);
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public void SetSoDienThoaiNull() {
-                this[this.tableRptVeTau.SoDienThoaiColumn] = global::System.Convert.DBNull;
+                this[this.tablerptVeTau.SoDienThoaiColumn] = global::System.Convert.DBNull;
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public bool IsCanCuocNull() {
-                return this.IsNull(this.tableRptVeTau.CanCuocColumn);
+                return this.IsNull(this.tablerptVeTau.CanCuocColumn);
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public void SetCanCuocNull() {
-                this[this.tableRptVeTau.CanCuocColumn] = global::System.Convert.DBNull;
+                this[this.tablerptVeTau.CanCuocColumn] = global::System.Convert.DBNull;
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public bool IsTenGaDiNull() {
-                return this.IsNull(this.tableRptVeTau.TenGaDiColumn);
+                return this.IsNull(this.tablerptVeTau.TenGaDiColumn);
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public void SetTenGaDiNull() {
-                this[this.tableRptVeTau.TenGaDiColumn] = global::System.Convert.DBNull;
+                this[this.tablerptVeTau.TenGaDiColumn] = global::System.Convert.DBNull;
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public bool IsTenGaDenNull() {
-                return this.IsNull(this.tableRptVeTau.TenGaDenColumn);
+                return this.IsNull(this.tablerptVeTau.TenGaDenColumn);
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public void SetTenGaDenNull() {
-                this[this.tableRptVeTau.TenGaDenColumn] = global::System.Convert.DBNull;
+                this[this.tablerptVeTau.TenGaDenColumn] = global::System.Convert.DBNull;
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public bool IsThoiGianKhoiHanhNull() {
-                return this.IsNull(this.tableRptVeTau.ThoiGianKhoiHanhColumn);
+                return this.IsNull(this.tablerptVeTau.ThoiGianKhoiHanhColumn);
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public void SetThoiGianKhoiHanhNull() {
-                this[this.tableRptVeTau.ThoiGianKhoiHanhColumn] = global::System.Convert.DBNull;
+                this[this.tablerptVeTau.ThoiGianKhoiHanhColumn] = global::System.Convert.DBNull;
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public bool IsTenTauNull() {
-                return this.IsNull(this.tableRptVeTau.TenTauColumn);
+                return this.IsNull(this.tablerptVeTau.TenTauColumn);
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public void SetTenTauNull() {
-                this[this.tableRptVeTau.TenTauColumn] = global::System.Convert.DBNull;
+                this[this.tablerptVeTau.TenTauColumn] = global::System.Convert.DBNull;
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public bool IsTenGheNull() {
-                return this.IsNull(this.tableRptVeTau.TenGheColumn);
+                return this.IsNull(this.tablerptVeTau.TenGheColumn);
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public void SetTenGheNull() {
-                this[this.tableRptVeTau.TenGheColumn] = global::System.Convert.DBNull;
+                this[this.tablerptVeTau.TenGheColumn] = global::System.Convert.DBNull;
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public bool IsGiaTienNull() {
-                return this.IsNull(this.tableRptVeTau.GiaTienColumn);
+                return this.IsNull(this.tablerptVeTau.GiaTienColumn);
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public void SetGiaTienNull() {
-                this[this.tableRptVeTau.GiaTienColumn] = global::System.Convert.DBNull;
+                this[this.tablerptVeTau.GiaTienColumn] = global::System.Convert.DBNull;
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public bool IsNgayDatVeNull() {
-                return this.IsNull(this.tableRptVeTau.NgayDatVeColumn);
+                return this.IsNull(this.tablerptVeTau.NgayDatVeColumn);
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public void SetNgayDatVeNull() {
-                this[this.tableRptVeTau.NgayDatVeColumn] = global::System.Convert.DBNull;
+                this[this.tablerptVeTau.NgayDatVeColumn] = global::System.Convert.DBNull;
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public bool IsTrangThaiNull() {
-                return this.IsNull(this.tableRptVeTau.TrangThaiColumn);
+                return this.IsNull(this.tablerptVeTau.TrangThaiColumn);
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public void SetTrangThaiNull() {
-                this[this.tableRptVeTau.TrangThaiColumn] = global::System.Convert.DBNull;
+                this[this.tablerptVeTau.TrangThaiColumn] = global::System.Convert.DBNull;
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public bool IsPhuongThucThanhToanNull() {
-                return this.IsNull(this.tableRptVeTau.PhuongThucThanhToanColumn);
+                return this.IsNull(this.tablerptVeTau.PhuongThucThanhToanColumn);
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public void SetPhuongThucThanhToanNull() {
-                this[this.tableRptVeTau.PhuongThucThanhToanColumn] = global::System.Convert.DBNull;
+                this[this.tablerptVeTau.PhuongThucThanhToanColumn] = global::System.Convert.DBNull;
             }
         }
         
         /// <summary>
         ///Represents strongly named DataRow class.
         ///</summary>
-        public partial class RptChuyenTauRow : global::System.Data.DataRow {
+        public partial class rptChuyenTauRow : global::System.Data.DataRow {
             
-            private RptChuyenTauDataTable tableRptChuyenTau;
+            private rptChuyenTauDataTable tablerptChuyenTau;
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            internal RptChuyenTauRow(global::System.Data.DataRowBuilder rb) : 
+            internal rptChuyenTauRow(global::System.Data.DataRowBuilder rb) : 
                     base(rb) {
-                this.tableRptChuyenTau = ((RptChuyenTauDataTable)(this.Table));
+                this.tablerptChuyenTau = ((rptChuyenTauDataTable)(this.Table));
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
@@ -2169,14 +2169,14 @@ namespace PresentationLayer {
             public int MaChuyenTau {
                 get {
                     try {
-                        return ((int)(this[this.tableRptChuyenTau.MaChuyenTauColumn]));
+                        return ((int)(this[this.tablerptChuyenTau.MaChuyenTauColumn]));
                     }
                     catch (global::System.InvalidCastException e) {
-                        throw new global::System.Data.StrongTypingException("The value for column \'MaChuyenTau\' in table \'RptChuyenTau\' is DBNull.", e);
+                        throw new global::System.Data.StrongTypingException("The value for column \'MaChuyenTau\' in table \'rptChuyenTau\' is DBNull.", e);
                     }
                 }
                 set {
-                    this[this.tableRptChuyenTau.MaChuyenTauColumn] = value;
+                    this[this.tablerptChuyenTau.MaChuyenTauColumn] = value;
                 }
             }
             
@@ -2185,14 +2185,14 @@ namespace PresentationLayer {
             public string TenGaDi {
                 get {
                     try {
-                        return ((string)(this[this.tableRptChuyenTau.TenGaDiColumn]));
+                        return ((string)(this[this.tablerptChuyenTau.TenGaDiColumn]));
                     }
                     catch (global::System.InvalidCastException e) {
-                        throw new global::System.Data.StrongTypingException("The value for column \'TenGaDi\' in table \'RptChuyenTau\' is DBNull.", e);
+                        throw new global::System.Data.StrongTypingException("The value for column \'TenGaDi\' in table \'rptChuyenTau\' is DBNull.", e);
                     }
                 }
                 set {
-                    this[this.tableRptChuyenTau.TenGaDiColumn] = value;
+                    this[this.tablerptChuyenTau.TenGaDiColumn] = value;
                 }
             }
             
@@ -2201,14 +2201,14 @@ namespace PresentationLayer {
             public string TenGaDen {
                 get {
                     try {
-                        return ((string)(this[this.tableRptChuyenTau.TenGaDenColumn]));
+                        return ((string)(this[this.tablerptChuyenTau.TenGaDenColumn]));
                     }
                     catch (global::System.InvalidCastException e) {
-                        throw new global::System.Data.StrongTypingException("The value for column \'TenGaDen\' in table \'RptChuyenTau\' is DBNull.", e);
+                        throw new global::System.Data.StrongTypingException("The value for column \'TenGaDen\' in table \'rptChuyenTau\' is DBNull.", e);
                     }
                 }
                 set {
-                    this[this.tableRptChuyenTau.TenGaDenColumn] = value;
+                    this[this.tablerptChuyenTau.TenGaDenColumn] = value;
                 }
             }
             
@@ -2217,14 +2217,14 @@ namespace PresentationLayer {
             public System.DateTime ThoiGianKhoiHanh {
                 get {
                     try {
-                        return ((global::System.DateTime)(this[this.tableRptChuyenTau.ThoiGianKhoiHanhColumn]));
+                        return ((global::System.DateTime)(this[this.tablerptChuyenTau.ThoiGianKhoiHanhColumn]));
                     }
                     catch (global::System.InvalidCastException e) {
-                        throw new global::System.Data.StrongTypingException("The value for column \'ThoiGianKhoiHanh\' in table \'RptChuyenTau\' is DBNull.", e);
+                        throw new global::System.Data.StrongTypingException("The value for column \'ThoiGianKhoiHanh\' in table \'rptChuyenTau\' is DBNull.", e);
                     }
                 }
                 set {
-                    this[this.tableRptChuyenTau.ThoiGianKhoiHanhColumn] = value;
+                    this[this.tablerptChuyenTau.ThoiGianKhoiHanhColumn] = value;
                 }
             }
             
@@ -2233,14 +2233,14 @@ namespace PresentationLayer {
             public System.DateTime ThoiGianDen {
                 get {
                     try {
-                        return ((global::System.DateTime)(this[this.tableRptChuyenTau.ThoiGianDenColumn]));
+                        return ((global::System.DateTime)(this[this.tablerptChuyenTau.ThoiGianDenColumn]));
                     }
                     catch (global::System.InvalidCastException e) {
-                        throw new global::System.Data.StrongTypingException("The value for column \'ThoiGianDen\' in table \'RptChuyenTau\' is DBNull.", e);
+                        throw new global::System.Data.StrongTypingException("The value for column \'ThoiGianDen\' in table \'rptChuyenTau\' is DBNull.", e);
                     }
                 }
                 set {
-                    this[this.tableRptChuyenTau.ThoiGianDenColumn] = value;
+                    this[this.tablerptChuyenTau.ThoiGianDenColumn] = value;
                 }
             }
             
@@ -2249,14 +2249,14 @@ namespace PresentationLayer {
             public string TenTau {
                 get {
                     try {
-                        return ((string)(this[this.tableRptChuyenTau.TenTauColumn]));
+                        return ((string)(this[this.tablerptChuyenTau.TenTauColumn]));
                     }
                     catch (global::System.InvalidCastException e) {
-                        throw new global::System.Data.StrongTypingException("The value for column \'TenTau\' in table \'RptChuyenTau\' is DBNull.", e);
+                        throw new global::System.Data.StrongTypingException("The value for column \'TenTau\' in table \'rptChuyenTau\' is DBNull.", e);
                     }
                 }
                 set {
-                    this[this.tableRptChuyenTau.TenTauColumn] = value;
+                    this[this.tablerptChuyenTau.TenTauColumn] = value;
                 }
             }
             
@@ -2265,14 +2265,14 @@ namespace PresentationLayer {
             public int SoGheTrong {
                 get {
                     try {
-                        return ((int)(this[this.tableRptChuyenTau.SoGheTrongColumn]));
+                        return ((int)(this[this.tablerptChuyenTau.SoGheTrongColumn]));
                     }
                     catch (global::System.InvalidCastException e) {
-                        throw new global::System.Data.StrongTypingException("The value for column \'SoGheTrong\' in table \'RptChuyenTau\' is DBNull.", e);
+                        throw new global::System.Data.StrongTypingException("The value for column \'SoGheTrong\' in table \'rptChuyenTau\' is DBNull.", e);
                     }
                 }
                 set {
-                    this[this.tableRptChuyenTau.SoGheTrongColumn] = value;
+                    this[this.tablerptChuyenTau.SoGheTrongColumn] = value;
                 }
             }
             
@@ -2281,126 +2281,126 @@ namespace PresentationLayer {
             public int SoGheDaDat {
                 get {
                     try {
-                        return ((int)(this[this.tableRptChuyenTau.SoGheDaDatColumn]));
+                        return ((int)(this[this.tablerptChuyenTau.SoGheDaDatColumn]));
                     }
                     catch (global::System.InvalidCastException e) {
-                        throw new global::System.Data.StrongTypingException("The value for column \'SoGheDaDat\' in table \'RptChuyenTau\' is DBNull.", e);
+                        throw new global::System.Data.StrongTypingException("The value for column \'SoGheDaDat\' in table \'rptChuyenTau\' is DBNull.", e);
                     }
                 }
                 set {
-                    this[this.tableRptChuyenTau.SoGheDaDatColumn] = value;
+                    this[this.tablerptChuyenTau.SoGheDaDatColumn] = value;
                 }
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public bool IsMaChuyenTauNull() {
-                return this.IsNull(this.tableRptChuyenTau.MaChuyenTauColumn);
+                return this.IsNull(this.tablerptChuyenTau.MaChuyenTauColumn);
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public void SetMaChuyenTauNull() {
-                this[this.tableRptChuyenTau.MaChuyenTauColumn] = global::System.Convert.DBNull;
+                this[this.tablerptChuyenTau.MaChuyenTauColumn] = global::System.Convert.DBNull;
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public bool IsTenGaDiNull() {
-                return this.IsNull(this.tableRptChuyenTau.TenGaDiColumn);
+                return this.IsNull(this.tablerptChuyenTau.TenGaDiColumn);
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public void SetTenGaDiNull() {
-                this[this.tableRptChuyenTau.TenGaDiColumn] = global::System.Convert.DBNull;
+                this[this.tablerptChuyenTau.TenGaDiColumn] = global::System.Convert.DBNull;
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public bool IsTenGaDenNull() {
-                return this.IsNull(this.tableRptChuyenTau.TenGaDenColumn);
+                return this.IsNull(this.tablerptChuyenTau.TenGaDenColumn);
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public void SetTenGaDenNull() {
-                this[this.tableRptChuyenTau.TenGaDenColumn] = global::System.Convert.DBNull;
+                this[this.tablerptChuyenTau.TenGaDenColumn] = global::System.Convert.DBNull;
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public bool IsThoiGianKhoiHanhNull() {
-                return this.IsNull(this.tableRptChuyenTau.ThoiGianKhoiHanhColumn);
+                return this.IsNull(this.tablerptChuyenTau.ThoiGianKhoiHanhColumn);
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public void SetThoiGianKhoiHanhNull() {
-                this[this.tableRptChuyenTau.ThoiGianKhoiHanhColumn] = global::System.Convert.DBNull;
+                this[this.tablerptChuyenTau.ThoiGianKhoiHanhColumn] = global::System.Convert.DBNull;
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public bool IsThoiGianDenNull() {
-                return this.IsNull(this.tableRptChuyenTau.ThoiGianDenColumn);
+                return this.IsNull(this.tablerptChuyenTau.ThoiGianDenColumn);
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public void SetThoiGianDenNull() {
-                this[this.tableRptChuyenTau.ThoiGianDenColumn] = global::System.Convert.DBNull;
+                this[this.tablerptChuyenTau.ThoiGianDenColumn] = global::System.Convert.DBNull;
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public bool IsTenTauNull() {
-                return this.IsNull(this.tableRptChuyenTau.TenTauColumn);
+                return this.IsNull(this.tablerptChuyenTau.TenTauColumn);
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public void SetTenTauNull() {
-                this[this.tableRptChuyenTau.TenTauColumn] = global::System.Convert.DBNull;
+                this[this.tablerptChuyenTau.TenTauColumn] = global::System.Convert.DBNull;
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public bool IsSoGheTrongNull() {
-                return this.IsNull(this.tableRptChuyenTau.SoGheTrongColumn);
+                return this.IsNull(this.tablerptChuyenTau.SoGheTrongColumn);
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public void SetSoGheTrongNull() {
-                this[this.tableRptChuyenTau.SoGheTrongColumn] = global::System.Convert.DBNull;
+                this[this.tablerptChuyenTau.SoGheTrongColumn] = global::System.Convert.DBNull;
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public bool IsSoGheDaDatNull() {
-                return this.IsNull(this.tableRptChuyenTau.SoGheDaDatColumn);
+                return this.IsNull(this.tablerptChuyenTau.SoGheDaDatColumn);
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public void SetSoGheDaDatNull() {
-                this[this.tableRptChuyenTau.SoGheDaDatColumn] = global::System.Convert.DBNull;
+                this[this.tablerptChuyenTau.SoGheDaDatColumn] = global::System.Convert.DBNull;
             }
         }
         
         /// <summary>
         ///Represents strongly named DataRow class.
         ///</summary>
-        public partial class RptKhachHangRow : global::System.Data.DataRow {
+        public partial class rptKhachHangRow : global::System.Data.DataRow {
             
-            private RptKhachHangDataTable tableRptKhachHang;
+            private rptKhachHangDataTable tablerptKhachHang;
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            internal RptKhachHangRow(global::System.Data.DataRowBuilder rb) : 
+            internal rptKhachHangRow(global::System.Data.DataRowBuilder rb) : 
                     base(rb) {
-                this.tableRptKhachHang = ((RptKhachHangDataTable)(this.Table));
+                this.tablerptKhachHang = ((rptKhachHangDataTable)(this.Table));
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
@@ -2408,14 +2408,14 @@ namespace PresentationLayer {
             public int MaKH {
                 get {
                     try {
-                        return ((int)(this[this.tableRptKhachHang.MaKHColumn]));
+                        return ((int)(this[this.tablerptKhachHang.MaKHColumn]));
                     }
                     catch (global::System.InvalidCastException e) {
-                        throw new global::System.Data.StrongTypingException("The value for column \'MaKH\' in table \'RptKhachHang\' is DBNull.", e);
+                        throw new global::System.Data.StrongTypingException("The value for column \'MaKH\' in table \'rptKhachHang\' is DBNull.", e);
                     }
                 }
                 set {
-                    this[this.tableRptKhachHang.MaKHColumn] = value;
+                    this[this.tablerptKhachHang.MaKHColumn] = value;
                 }
             }
             
@@ -2424,14 +2424,14 @@ namespace PresentationLayer {
             public string HoVaTen {
                 get {
                     try {
-                        return ((string)(this[this.tableRptKhachHang.HoVaTenColumn]));
+                        return ((string)(this[this.tablerptKhachHang.HoVaTenColumn]));
                     }
                     catch (global::System.InvalidCastException e) {
-                        throw new global::System.Data.StrongTypingException("The value for column \'HoVaTen\' in table \'RptKhachHang\' is DBNull.", e);
+                        throw new global::System.Data.StrongTypingException("The value for column \'HoVaTen\' in table \'rptKhachHang\' is DBNull.", e);
                     }
                 }
                 set {
-                    this[this.tableRptKhachHang.HoVaTenColumn] = value;
+                    this[this.tablerptKhachHang.HoVaTenColumn] = value;
                 }
             }
             
@@ -2440,14 +2440,14 @@ namespace PresentationLayer {
             public string Email {
                 get {
                     try {
-                        return ((string)(this[this.tableRptKhachHang.EmailColumn]));
+                        return ((string)(this[this.tablerptKhachHang.EmailColumn]));
                     }
                     catch (global::System.InvalidCastException e) {
-                        throw new global::System.Data.StrongTypingException("The value for column \'Email\' in table \'RptKhachHang\' is DBNull.", e);
+                        throw new global::System.Data.StrongTypingException("The value for column \'Email\' in table \'rptKhachHang\' is DBNull.", e);
                     }
                 }
                 set {
-                    this[this.tableRptKhachHang.EmailColumn] = value;
+                    this[this.tablerptKhachHang.EmailColumn] = value;
                 }
             }
             
@@ -2456,14 +2456,14 @@ namespace PresentationLayer {
             public string SoDienThoai {
                 get {
                     try {
-                        return ((string)(this[this.tableRptKhachHang.SoDienThoaiColumn]));
+                        return ((string)(this[this.tablerptKhachHang.SoDienThoaiColumn]));
                     }
                     catch (global::System.InvalidCastException e) {
-                        throw new global::System.Data.StrongTypingException("The value for column \'SoDienThoai\' in table \'RptKhachHang\' is DBNull.", e);
+                        throw new global::System.Data.StrongTypingException("The value for column \'SoDienThoai\' in table \'rptKhachHang\' is DBNull.", e);
                     }
                 }
                 set {
-                    this[this.tableRptKhachHang.SoDienThoaiColumn] = value;
+                    this[this.tablerptKhachHang.SoDienThoaiColumn] = value;
                 }
             }
             
@@ -2472,14 +2472,14 @@ namespace PresentationLayer {
             public string DiaChi {
                 get {
                     try {
-                        return ((string)(this[this.tableRptKhachHang.DiaChiColumn]));
+                        return ((string)(this[this.tablerptKhachHang.DiaChiColumn]));
                     }
                     catch (global::System.InvalidCastException e) {
-                        throw new global::System.Data.StrongTypingException("The value for column \'DiaChi\' in table \'RptKhachHang\' is DBNull.", e);
+                        throw new global::System.Data.StrongTypingException("The value for column \'DiaChi\' in table \'rptKhachHang\' is DBNull.", e);
                     }
                 }
                 set {
-                    this[this.tableRptKhachHang.DiaChiColumn] = value;
+                    this[this.tablerptKhachHang.DiaChiColumn] = value;
                 }
             }
             
@@ -2488,14 +2488,14 @@ namespace PresentationLayer {
             public int SoLuongVeDaMua {
                 get {
                     try {
-                        return ((int)(this[this.tableRptKhachHang.SoLuongVeDaMuaColumn]));
+                        return ((int)(this[this.tablerptKhachHang.SoLuongVeDaMuaColumn]));
                     }
                     catch (global::System.InvalidCastException e) {
-                        throw new global::System.Data.StrongTypingException("The value for column \'SoLuongVeDaMua\' in table \'RptKhachHang\' is DBNull.", e);
+                        throw new global::System.Data.StrongTypingException("The value for column \'SoLuongVeDaMua\' in table \'rptKhachHang\' is DBNull.", e);
                     }
                 }
                 set {
-                    this[this.tableRptKhachHang.SoLuongVeDaMuaColumn] = value;
+                    this[this.tablerptKhachHang.SoLuongVeDaMuaColumn] = value;
                 }
             }
             
@@ -2504,114 +2504,114 @@ namespace PresentationLayer {
             public decimal TongTienDaThanhToan {
                 get {
                     try {
-                        return ((decimal)(this[this.tableRptKhachHang.TongTienDaThanhToanColumn]));
+                        return ((decimal)(this[this.tablerptKhachHang.TongTienDaThanhToanColumn]));
                     }
                     catch (global::System.InvalidCastException e) {
-                        throw new global::System.Data.StrongTypingException("The value for column \'TongTienDaThanhToan\' in table \'RptKhachHang\' is DBNull.", e);
+                        throw new global::System.Data.StrongTypingException("The value for column \'TongTienDaThanhToan\' in table \'rptKhachHang\' is DBNull.", e);
                     }
                 }
                 set {
-                    this[this.tableRptKhachHang.TongTienDaThanhToanColumn] = value;
+                    this[this.tablerptKhachHang.TongTienDaThanhToanColumn] = value;
                 }
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public bool IsMaKHNull() {
-                return this.IsNull(this.tableRptKhachHang.MaKHColumn);
+                return this.IsNull(this.tablerptKhachHang.MaKHColumn);
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public void SetMaKHNull() {
-                this[this.tableRptKhachHang.MaKHColumn] = global::System.Convert.DBNull;
+                this[this.tablerptKhachHang.MaKHColumn] = global::System.Convert.DBNull;
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public bool IsHoVaTenNull() {
-                return this.IsNull(this.tableRptKhachHang.HoVaTenColumn);
+                return this.IsNull(this.tablerptKhachHang.HoVaTenColumn);
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public void SetHoVaTenNull() {
-                this[this.tableRptKhachHang.HoVaTenColumn] = global::System.Convert.DBNull;
+                this[this.tablerptKhachHang.HoVaTenColumn] = global::System.Convert.DBNull;
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public bool IsEmailNull() {
-                return this.IsNull(this.tableRptKhachHang.EmailColumn);
+                return this.IsNull(this.tablerptKhachHang.EmailColumn);
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public void SetEmailNull() {
-                this[this.tableRptKhachHang.EmailColumn] = global::System.Convert.DBNull;
+                this[this.tablerptKhachHang.EmailColumn] = global::System.Convert.DBNull;
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public bool IsSoDienThoaiNull() {
-                return this.IsNull(this.tableRptKhachHang.SoDienThoaiColumn);
+                return this.IsNull(this.tablerptKhachHang.SoDienThoaiColumn);
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public void SetSoDienThoaiNull() {
-                this[this.tableRptKhachHang.SoDienThoaiColumn] = global::System.Convert.DBNull;
+                this[this.tablerptKhachHang.SoDienThoaiColumn] = global::System.Convert.DBNull;
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public bool IsDiaChiNull() {
-                return this.IsNull(this.tableRptKhachHang.DiaChiColumn);
+                return this.IsNull(this.tablerptKhachHang.DiaChiColumn);
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public void SetDiaChiNull() {
-                this[this.tableRptKhachHang.DiaChiColumn] = global::System.Convert.DBNull;
+                this[this.tablerptKhachHang.DiaChiColumn] = global::System.Convert.DBNull;
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public bool IsSoLuongVeDaMuaNull() {
-                return this.IsNull(this.tableRptKhachHang.SoLuongVeDaMuaColumn);
+                return this.IsNull(this.tablerptKhachHang.SoLuongVeDaMuaColumn);
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public void SetSoLuongVeDaMuaNull() {
-                this[this.tableRptKhachHang.SoLuongVeDaMuaColumn] = global::System.Convert.DBNull;
+                this[this.tablerptKhachHang.SoLuongVeDaMuaColumn] = global::System.Convert.DBNull;
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public bool IsTongTienDaThanhToanNull() {
-                return this.IsNull(this.tableRptKhachHang.TongTienDaThanhToanColumn);
+                return this.IsNull(this.tablerptKhachHang.TongTienDaThanhToanColumn);
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public void SetTongTienDaThanhToanNull() {
-                this[this.tableRptKhachHang.TongTienDaThanhToanColumn] = global::System.Convert.DBNull;
+                this[this.tablerptKhachHang.TongTienDaThanhToanColumn] = global::System.Convert.DBNull;
             }
         }
         
         /// <summary>
         ///Represents strongly named DataRow class.
         ///</summary>
-        public partial class RptDoanhThuRow : global::System.Data.DataRow {
+        public partial class rptDoanhThuRow : global::System.Data.DataRow {
             
-            private RptDoanhThuDataTable tableRptDoanhThu;
+            private rptDoanhThuDataTable tablerptDoanhThu;
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            internal RptDoanhThuRow(global::System.Data.DataRowBuilder rb) : 
+            internal rptDoanhThuRow(global::System.Data.DataRowBuilder rb) : 
                     base(rb) {
-                this.tableRptDoanhThu = ((RptDoanhThuDataTable)(this.Table));
+                this.tablerptDoanhThu = ((rptDoanhThuDataTable)(this.Table));
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
@@ -2619,14 +2619,14 @@ namespace PresentationLayer {
             public int Thang {
                 get {
                     try {
-                        return ((int)(this[this.tableRptDoanhThu.ThangColumn]));
+                        return ((int)(this[this.tablerptDoanhThu.ThangColumn]));
                     }
                     catch (global::System.InvalidCastException e) {
-                        throw new global::System.Data.StrongTypingException("The value for column \'Thang\' in table \'RptDoanhThu\' is DBNull.", e);
+                        throw new global::System.Data.StrongTypingException("The value for column \'Thang\' in table \'rptDoanhThu\' is DBNull.", e);
                     }
                 }
                 set {
-                    this[this.tableRptDoanhThu.ThangColumn] = value;
+                    this[this.tablerptDoanhThu.ThangColumn] = value;
                 }
             }
             
@@ -2635,14 +2635,14 @@ namespace PresentationLayer {
             public int Nam {
                 get {
                     try {
-                        return ((int)(this[this.tableRptDoanhThu.NamColumn]));
+                        return ((int)(this[this.tablerptDoanhThu.NamColumn]));
                     }
                     catch (global::System.InvalidCastException e) {
-                        throw new global::System.Data.StrongTypingException("The value for column \'Nam\' in table \'RptDoanhThu\' is DBNull.", e);
+                        throw new global::System.Data.StrongTypingException("The value for column \'Nam\' in table \'rptDoanhThu\' is DBNull.", e);
                     }
                 }
                 set {
-                    this[this.tableRptDoanhThu.NamColumn] = value;
+                    this[this.tablerptDoanhThu.NamColumn] = value;
                 }
             }
             
@@ -2651,14 +2651,14 @@ namespace PresentationLayer {
             public int SoLuongVe {
                 get {
                     try {
-                        return ((int)(this[this.tableRptDoanhThu.SoLuongVeColumn]));
+                        return ((int)(this[this.tablerptDoanhThu.SoLuongVeColumn]));
                     }
                     catch (global::System.InvalidCastException e) {
-                        throw new global::System.Data.StrongTypingException("The value for column \'SoLuongVe\' in table \'RptDoanhThu\' is DBNull.", e);
+                        throw new global::System.Data.StrongTypingException("The value for column \'SoLuongVe\' in table \'rptDoanhThu\' is DBNull.", e);
                     }
                 }
                 set {
-                    this[this.tableRptDoanhThu.SoLuongVeColumn] = value;
+                    this[this.tablerptDoanhThu.SoLuongVeColumn] = value;
                 }
             }
             
@@ -2667,14 +2667,14 @@ namespace PresentationLayer {
             public decimal DoanhThu {
                 get {
                     try {
-                        return ((decimal)(this[this.tableRptDoanhThu.DoanhThuColumn]));
+                        return ((decimal)(this[this.tablerptDoanhThu.DoanhThuColumn]));
                     }
                     catch (global::System.InvalidCastException e) {
-                        throw new global::System.Data.StrongTypingException("The value for column \'DoanhThu\' in table \'RptDoanhThu\' is DBNull.", e);
+                        throw new global::System.Data.StrongTypingException("The value for column \'DoanhThu\' in table \'rptDoanhThu\' is DBNull.", e);
                     }
                 }
                 set {
-                    this[this.tableRptDoanhThu.DoanhThuColumn] = value;
+                    this[this.tablerptDoanhThu.DoanhThuColumn] = value;
                 }
             }
             
@@ -2683,75 +2683,75 @@ namespace PresentationLayer {
             public decimal TiLe {
                 get {
                     try {
-                        return ((decimal)(this[this.tableRptDoanhThu.TiLeColumn]));
+                        return ((decimal)(this[this.tablerptDoanhThu.TiLeColumn]));
                     }
                     catch (global::System.InvalidCastException e) {
-                        throw new global::System.Data.StrongTypingException("The value for column \'TiLe\' in table \'RptDoanhThu\' is DBNull.", e);
+                        throw new global::System.Data.StrongTypingException("The value for column \'TiLe\' in table \'rptDoanhThu\' is DBNull.", e);
                     }
                 }
                 set {
-                    this[this.tableRptDoanhThu.TiLeColumn] = value;
+                    this[this.tablerptDoanhThu.TiLeColumn] = value;
                 }
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public bool IsThangNull() {
-                return this.IsNull(this.tableRptDoanhThu.ThangColumn);
+                return this.IsNull(this.tablerptDoanhThu.ThangColumn);
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public void SetThangNull() {
-                this[this.tableRptDoanhThu.ThangColumn] = global::System.Convert.DBNull;
+                this[this.tablerptDoanhThu.ThangColumn] = global::System.Convert.DBNull;
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public bool IsNamNull() {
-                return this.IsNull(this.tableRptDoanhThu.NamColumn);
+                return this.IsNull(this.tablerptDoanhThu.NamColumn);
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public void SetNamNull() {
-                this[this.tableRptDoanhThu.NamColumn] = global::System.Convert.DBNull;
+                this[this.tablerptDoanhThu.NamColumn] = global::System.Convert.DBNull;
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public bool IsSoLuongVeNull() {
-                return this.IsNull(this.tableRptDoanhThu.SoLuongVeColumn);
+                return this.IsNull(this.tablerptDoanhThu.SoLuongVeColumn);
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public void SetSoLuongVeNull() {
-                this[this.tableRptDoanhThu.SoLuongVeColumn] = global::System.Convert.DBNull;
+                this[this.tablerptDoanhThu.SoLuongVeColumn] = global::System.Convert.DBNull;
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public bool IsDoanhThuNull() {
-                return this.IsNull(this.tableRptDoanhThu.DoanhThuColumn);
+                return this.IsNull(this.tablerptDoanhThu.DoanhThuColumn);
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public void SetDoanhThuNull() {
-                this[this.tableRptDoanhThu.DoanhThuColumn] = global::System.Convert.DBNull;
+                this[this.tablerptDoanhThu.DoanhThuColumn] = global::System.Convert.DBNull;
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public bool IsTiLeNull() {
-                return this.IsNull(this.tableRptDoanhThu.TiLeColumn);
+                return this.IsNull(this.tablerptDoanhThu.TiLeColumn);
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
             public void SetTiLeNull() {
-                this[this.tableRptDoanhThu.TiLeColumn] = global::System.Convert.DBNull;
+                this[this.tablerptDoanhThu.TiLeColumn] = global::System.Convert.DBNull;
             }
         }
         
@@ -2759,22 +2759,22 @@ namespace PresentationLayer {
         ///Row event argument class
         ///</summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-        public class RptVeTauRowChangeEvent : global::System.EventArgs {
+        public class rptVeTauRowChangeEvent : global::System.EventArgs {
             
-            private RptVeTauRow eventRow;
+            private rptVeTauRow eventRow;
             
             private global::System.Data.DataRowAction eventAction;
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public RptVeTauRowChangeEvent(RptVeTauRow row, global::System.Data.DataRowAction action) {
+            public rptVeTauRowChangeEvent(rptVeTauRow row, global::System.Data.DataRowAction action) {
                 this.eventRow = row;
                 this.eventAction = action;
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public RptVeTauRow Row {
+            public rptVeTauRow Row {
                 get {
                     return this.eventRow;
                 }
@@ -2793,22 +2793,22 @@ namespace PresentationLayer {
         ///Row event argument class
         ///</summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-        public class RptChuyenTauRowChangeEvent : global::System.EventArgs {
+        public class rptChuyenTauRowChangeEvent : global::System.EventArgs {
             
-            private RptChuyenTauRow eventRow;
+            private rptChuyenTauRow eventRow;
             
             private global::System.Data.DataRowAction eventAction;
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public RptChuyenTauRowChangeEvent(RptChuyenTauRow row, global::System.Data.DataRowAction action) {
+            public rptChuyenTauRowChangeEvent(rptChuyenTauRow row, global::System.Data.DataRowAction action) {
                 this.eventRow = row;
                 this.eventAction = action;
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public RptChuyenTauRow Row {
+            public rptChuyenTauRow Row {
                 get {
                     return this.eventRow;
                 }
@@ -2827,22 +2827,22 @@ namespace PresentationLayer {
         ///Row event argument class
         ///</summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-        public class RptKhachHangRowChangeEvent : global::System.EventArgs {
+        public class rptKhachHangRowChangeEvent : global::System.EventArgs {
             
-            private RptKhachHangRow eventRow;
+            private rptKhachHangRow eventRow;
             
             private global::System.Data.DataRowAction eventAction;
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public RptKhachHangRowChangeEvent(RptKhachHangRow row, global::System.Data.DataRowAction action) {
+            public rptKhachHangRowChangeEvent(rptKhachHangRow row, global::System.Data.DataRowAction action) {
                 this.eventRow = row;
                 this.eventAction = action;
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public RptKhachHangRow Row {
+            public rptKhachHangRow Row {
                 get {
                     return this.eventRow;
                 }
@@ -2861,22 +2861,22 @@ namespace PresentationLayer {
         ///Row event argument class
         ///</summary>
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-        public class RptDoanhThuRowChangeEvent : global::System.EventArgs {
+        public class rptDoanhThuRowChangeEvent : global::System.EventArgs {
             
-            private RptDoanhThuRow eventRow;
+            private rptDoanhThuRow eventRow;
             
             private global::System.Data.DataRowAction eventAction;
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public RptDoanhThuRowChangeEvent(RptDoanhThuRow row, global::System.Data.DataRowAction action) {
+            public rptDoanhThuRowChangeEvent(rptDoanhThuRow row, global::System.Data.DataRowAction action) {
                 this.eventRow = row;
                 this.eventAction = action;
             }
             
             [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
             [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")]
-            public RptDoanhThuRow Row {
+            public rptDoanhThuRow Row {
                 get {
                     return this.eventRow;
                 }

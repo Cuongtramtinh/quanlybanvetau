@@ -4,15 +4,15 @@
 
     partial class ReportDataset
     {
-        partial class RptChuyenTauDataTable
+        partial class rptChuyenTauDataTable
         {
         }
 
-        partial class RptDoanhThuDataTable
+        partial class rptDoanhThuDataTable
         {
         }
 
-        partial class RptVeTauDataTable
+        partial class rptVeTauDataTable
         {
         }
     }

@@ -12,7 +12,7 @@
   <xs:element name="ReportDataset" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_UserDSName="ReportDataset" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="ReportDataset">
     <xs:complexType>
       <xs:choice minOccurs="0" maxOccurs="unbounded">
-        <xs:element name="RptVeTau" msprop:Generator_RowEvHandlerName="RptVeTauRowChangeEventHandler" msprop:Generator_RowDeletedName="RptVeTauRowDeleted" msprop:Generator_RowDeletingName="RptVeTauRowDeleting" msprop:Generator_RowEvArgName="RptVeTauRowChangeEvent" msprop:Generator_TablePropName="RptVeTau" msprop:Generator_RowChangedName="RptVeTauRowChanged" msprop:Generator_UserTableName="RptVeTau" msprop:Generator_RowChangingName="RptVeTauRowChanging" msprop:Generator_RowClassName="RptVeTauRow" msprop:Generator_TableClassName="RptVeTauDataTable" msprop:Generator_TableVarName="tableRptVeTau">
+        <xs:element name="rptVeTau" msprop:Generator_RowEvHandlerName="rptVeTauRowChangeEventHandler" msprop:Generator_RowDeletedName="rptVeTauRowDeleted" msprop:Generator_RowDeletingName="rptVeTauRowDeleting" msprop:Generator_RowEvArgName="rptVeTauRowChangeEvent" msprop:Generator_TablePropName="rptVeTau" msprop:Generator_RowChangedName="rptVeTauRowChanged" msprop:Generator_UserTableName="rptVeTau" msprop:Generator_RowChangingName="rptVeTauRowChanging" msprop:Generator_RowClassName="rptVeTauRow" msprop:Generator_TableClassName="rptVeTauDataTable" msprop:Generator_TableVarName="tablerptVeTau">
           <xs:complexType>
             <xs:sequence>
               <xs:element name="MaVeTau" msprop:Generator_ColumnPropNameInTable="MaVeTauColumn" msprop:Generator_ColumnPropNameInRow="MaVeTau" msprop:Generator_UserColumnName="MaVeTau" msprop:Generator_ColumnVarNameInTable="columnMaVeTau" type="xs:int" minOccurs="0" />
@@ -31,7 +31,7 @@
             </xs:sequence>
           </xs:complexType>
         </xs:element>
-        <xs:element name="RptChuyenTau" msprop:Generator_RowEvHandlerName="RptChuyenTauRowChangeEventHandler" msprop:Generator_RowDeletedName="RptChuyenTauRowDeleted" msprop:Generator_RowDeletingName="RptChuyenTauRowDeleting" msprop:Generator_RowEvArgName="RptChuyenTauRowChangeEvent" msprop:Generator_TablePropName="RptChuyenTau" msprop:Generator_RowChangedName="RptChuyenTauRowChanged" msprop:Generator_UserTableName="RptChuyenTau" msprop:Generator_RowChangingName="RptChuyenTauRowChanging" msprop:Generator_RowClassName="RptChuyenTauRow" msprop:Generator_TableClassName="RptChuyenTauDataTable" msprop:Generator_TableVarName="tableRptChuyenTau">
+        <xs:element name="rptChuyenTau" msprop:Generator_RowEvHandlerName="rptChuyenTauRowChangeEventHandler" msprop:Generator_RowDeletedName="rptChuyenTauRowDeleted" msprop:Generator_RowDeletingName="rptChuyenTauRowDeleting" msprop:Generator_RowEvArgName="rptChuyenTauRowChangeEvent" msprop:Generator_TablePropName="rptChuyenTau" msprop:Generator_RowChangedName="rptChuyenTauRowChanged" msprop:Generator_UserTableName="rptChuyenTau" msprop:Generator_RowChangingName="rptChuyenTauRowChanging" msprop:Generator_RowClassName="rptChuyenTauRow" msprop:Generator_TableClassName="rptChuyenTauDataTable" msprop:Generator_TableVarName="tablerptChuyenTau">
           <xs:complexType>
             <xs:sequence>
               <xs:element name="MaChuyenTau" msprop:Generator_ColumnPropNameInTable="MaChuyenTauColumn" msprop:Generator_ColumnPropNameInRow="MaChuyenTau" msprop:Generator_UserColumnName="MaChuyenTau" msprop:Generator_ColumnVarNameInTable="columnMaChuyenTau" type="xs:int" minOccurs="0" />
@@ -45,7 +45,7 @@
             </xs:sequence>
           </xs:complexType>
         </xs:element>
-        <xs:element name="RptKhachHang" msprop:Generator_RowEvHandlerName="RptKhachHangRowChangeEventHandler" msprop:Generator_RowDeletedName="RptKhachHangRowDeleted" msprop:Generator_RowDeletingName="RptKhachHangRowDeleting" msprop:Generator_RowEvArgName="RptKhachHangRowChangeEvent" msprop:Generator_TablePropName="RptKhachHang" msprop:Generator_RowChangedName="RptKhachHangRowChanged" msprop:Generator_UserTableName="RptKhachHang" msprop:Generator_RowChangingName="RptKhachHangRowChanging" msprop:Generator_RowClassName="RptKhachHangRow" msprop:Generator_TableClassName="RptKhachHangDataTable" msprop:Generator_TableVarName="tableRptKhachHang">
+        <xs:element name="rptKhachHang" msprop:Generator_RowEvHandlerName="rptKhachHangRowChangeEventHandler" msprop:Generator_RowDeletedName="rptKhachHangRowDeleted" msprop:Generator_RowDeletingName="rptKhachHangRowDeleting" msprop:Generator_RowEvArgName="rptKhachHangRowChangeEvent" msprop:Generator_TablePropName="rptKhachHang" msprop:Generator_RowChangedName="rptKhachHangRowChanged" msprop:Generator_UserTableName="rptKhachHang" msprop:Generator_RowChangingName="rptKhachHangRowChanging" msprop:Generator_RowClassName="rptKhachHangRow" msprop:Generator_TableClassName="rptKhachHangDataTable" msprop:Generator_TableVarName="tablerptKhachHang">
           <xs:complexType>
             <xs:sequence>
               <xs:element name="MaKH" msprop:Generator_ColumnPropNameInTable="MaKHColumn" msprop:Generator_ColumnPropNameInRow="MaKH" msprop:Generator_UserColumnName="MaKH" msprop:Generator_ColumnVarNameInTable="columnMaKH" type="xs:int" minOccurs="0" />
@@ -58,7 +58,7 @@
             </xs:sequence>
           </xs:complexType>
         </xs:element>
-        <xs:element name="RptDoanhThu" msprop:Generator_RowEvHandlerName="RptDoanhThuRowChangeEventHandler" msprop:Generator_RowDeletedName="RptDoanhThuRowDeleted" msprop:Generator_RowDeletingName="RptDoanhThuRowDeleting" msprop:Generator_RowEvArgName="RptDoanhThuRowChangeEvent" msprop:Generator_TablePropName="RptDoanhThu" msprop:Generator_RowChangedName="RptDoanhThuRowChanged" msprop:Generator_UserTableName="RptDoanhThu" msprop:Generator_RowChangingName="RptDoanhThuRowChanging" msprop:Generator_RowClassName="RptDoanhThuRow" msprop:Generator_TableClassName="RptDoanhThuDataTable" msprop:Generator_TableVarName="tableRptDoanhThu">
+        <xs:element name="rptDoanhThu" msprop:Generator_RowEvHandlerName="rptDoanhThuRowChangeEventHandler" msprop:Generator_RowDeletedName="rptDoanhThuRowDeleted" msprop:Generator_RowDeletingName="rptDoanhThuRowDeleting" msprop:Generator_RowEvArgName="rptDoanhThuRowChangeEvent" msprop:Generator_TablePropName="rptDoanhThu" msprop:Generator_RowChangedName="rptDoanhThuRowChanged" msprop:Generator_UserTableName="rptDoanhThu" msprop:Generator_RowChangingName="rptDoanhThuRowChanging" msprop:Generator_RowClassName="rptDoanhThuRow" msprop:Generator_TableClassName="rptDoanhThuDataTable" msprop:Generator_TableVarName="tablerptDoanhThu">
           <xs:complexType>
             <xs:sequence>
               <xs:element name="Thang" msprop:Generator_ColumnPropNameInTable="ThangColumn" msprop:Generator_ColumnPropNameInRow="Thang" msprop:Generator_UserColumnName="Thang" msprop:Generator_ColumnVarNameInTable="columnThang" type="xs:int" minOccurs="0" />

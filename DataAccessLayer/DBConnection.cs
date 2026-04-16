@@ -4,7 +4,7 @@ namespace DataAccessLayer
 {
     public class DBConnection
     {
-        private string connStr = "server=localhost;user=root;password=Cuong22122004@;database=qlybanvetau;";
+        private string connStr = "Server=localhost;Port=3306;Database=qlybanvetau;Uid=root;Pwd=123456;Charset=utf8;";
 
         public MySqlConnection GetConnection()
         {
